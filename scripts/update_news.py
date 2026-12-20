@@ -54,8 +54,7 @@ def main():
                 })
         except Exception as exc:
             print(f"Feed unavailable for {query!r}: {exc}")
-    items.sort(key=lambda item: item["timestamp"], reverse=True)
-    payload = {
+    items.extend([{\n        "category": "editorial", "label": "Book Updates",\n        "title": "News & Updates page and daily research feed introduced",\n        "link": "https://brad-hobbswd.github.io/the-coming-of-christ/",\n        "source": "The Coming of Christ", "date": "2026-12-20",\n        "timestamp": datetime(2026, 12, 20, tzinfo=timezone.utc).timestamp(),\n        "summary": "A dedicated page now brings together dated world developments, biblical and historical research, and editorial updates. The news feed is scheduled to refresh daily; reporting is kept distinct from conclusions about prophetic fulfillment."\n    }])\n    items.sort(key=lambda item: item["timestamp"], reverse=True)\n    payload = {
         "updated_utc": datetime.now(timezone.utc).isoformat(),
         "notice": "Automatically aggregated headlines. Consult linked original sources; reporting is not a determination of prophetic fulfillment.",
         "items": items[:60]
