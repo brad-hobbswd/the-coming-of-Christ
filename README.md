@@ -4,6 +4,12 @@
 
 **Author: Bradley Hobbs**
 
+## Read the Book Online
+
+Visit the published project page:
+
+[THE COMING OF CHRIST: Read Online](https://brad-hobbswd.github.io/the-coming-of-christ/)
+
 ---
 
 ## About This Book
