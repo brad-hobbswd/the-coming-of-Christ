@@ -71,8 +71,7 @@ def main():
         "notice": "Automatically aggregated headlines. Consult linked original sources; reporting is not a determination of prophetic fulfillment.",
         "items": items[:60]
     }
-    Path("news.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "
-", encoding="utf-8")
+    Path("news.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Wrote {len(payload['items'])} news items.")
 
 if __name__ == "__main__":
