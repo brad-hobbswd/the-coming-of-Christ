@@ -21,6 +21,32 @@ class TextExtractor(HTMLParser):
             if value:
                 self.parts.append(value)
 
+def section_for(filename):
+    name = filename.lower()
+    if name in {"index.html", "contents.html"}:
+        return "Book Overview & Table of Contents"
+    if name in {"preface.html", "dedication.html", "acknowledge.html", "author.html", "publication.html", "reader.html"}:
+        return "Front Matter & Reading Guide"
+    if name.startswith("chap"):
+        try:
+            number = int(re.search(r"chap(\\d+)", name).group(1))
+        except (AttributeError, ValueError):
+            return "Main Book"
+        if number <= 3: return "Part One · The Promise of His Coming"
+        if number <= 6: return "Part Two · The Gathering, Resurrection, and Appearing"
+        if number <= 9: return "Part Three · Daniel, the Tribulation, and the Day of the Lord"
+        if number <= 12: return "Part Four · Israel, the Witnesses, and the Kingdom"
+        return "Part Five · The Return of the King and the Final Kingdom"
+    if name.startswith("apex"):
+        return "Appendices & Research References"
+    if name in {"conclude.html"}:
+        return "Final Conclusion"
+    if name in {"news.html"}:
+        return "News, Research & Editorial Updates"
+    if name in {"part1.html"}:
+        return "Book Structure & Parts"
+    return "Book Content"
+
 def main():
     pages = []
     for path in sorted(Path(".").glob("*.html")):
@@ -36,7 +62,7 @@ def main():
         pages.append({
             "url": path.name,
             "title": title,
-            "section": path.stem.replace("chap", "Chapter ").replace("apex", "Appendix ").replace("-", " ").title(),
+            "section": section_for(path.name),
             "text": text[:60000]
         })
     Path("search-index.json").write_text(json.dumps({"pages": pages}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
