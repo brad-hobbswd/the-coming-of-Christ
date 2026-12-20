@@ -25,3 +25,16 @@ body{background-color:var(--paper);background-image:radial-gradient(ellipse at 2
 @media(max-width:680px){.hero{padding:42px 18px}.paper{padding:28px 21px}.paper p{text-align:left;text-indent:1em}.paper h2{font-size:1.8rem}}
 
 .search-nav{display:inline-flex;align-items:center;justify-content:center;flex:0 0 38px;width:38px;height:38px;margin-left:auto;border:1px solid rgba(217,201,159,.58);border-radius:50%;color:var(--gold-light)!important;text-decoration:none}.search-nav svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.search-nav:hover,.search-nav:focus-visible{background:rgba(255,255,255,.1);outline:2px solid var(--gold-light);outline-offset:3px}@media(max-width:680px){.search-nav{margin:8px 0 0;align-self:flex-end}}
+
+
+/* CONSISTENT SECTION GROUPING ACROSS THE BOOK */
+.paper > hr{border:0;border-top:1px solid var(--gold);margin:2.8em auto;width:72%;opacity:.7}
+.paper .section-label{display:block;margin:2.8em 0 .65em;color:#8a7046;font:700 .74rem "Source Sans 3",sans-serif;letter-spacing:.2em;text-transform:uppercase;text-align:center}
+.paper .section-label + h2{margin-top:.5em;padding:0 0 .65em;border-bottom:1px solid var(--line)}
+.paper h2,.paper h3{scroll-margin-top:24px}
+.paper h3 + p{margin-top:.5em}
+.paper .group-intro{max-width:720px;margin:0 auto 1.5em;text-align:center;color:var(--muted);font-style:italic}
+.paper .group-break{margin:3em 0 2em;padding:1.2em 1.4em;background:#eee6d7;border-top:1px solid var(--gold);border-bottom:1px solid var(--line)}
+.paper .group-break h2{margin:.2em 0 .4em;border:0;padding:0}
+.paper .group-break p{margin:0;text-align:center;text-indent:0;color:var(--muted)}
+@media(max-width:680px){.paper > hr{margin:2.2em auto;width:82%}.paper .group-break{padding:1em}}
