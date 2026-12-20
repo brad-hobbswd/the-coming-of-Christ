@@ -10,7 +10,8 @@
       "source": "Reuters",
       "date": "2026-12-10",
       "timestamp": 1796882640,
-      "summary": "Reuters reports on the formation of Israel's new government and the political transition. The report provides current political context; the development should not be treated as proof of a specific prophetic interpretation."
+      "summary": "Reuters reports on the formation of Israel's new government and the political transition. The report provides current political context; the development should not be treated as proof of a specific prophetic interpretation.",
+      "reference": "NEWS-001"
     },
     {
       "category": "world",
@@ -20,7 +21,8 @@
       "source": "Associated Press",
       "date": "2026-12-20",
       "timestamp": 1797800400,
-      "summary": "The Associated Press summarizes humanitarian conditions and several regional developments. The article provides reporting context and should be read alongside additional reliable coverage."
+      "summary": "The Associated Press summarizes humanitarian conditions and several regional developments. The article provides reporting context and should be read alongside additional reliable coverage.",
+      "reference": "NEWS-002"
     },
     {
       "category": "world",
@@ -30,7 +32,8 @@
       "source": "Anadolu Agency",
       "date": "2026-12-20",
       "timestamp": 1797800400,
-      "summary": "A dated overview of international developments, including diplomacy and regional security issues. The briefing is a news summary, not a theological assessment."
+      "summary": "A dated overview of international developments, including diplomacy and regional security issues. The briefing is a news summary, not a theological assessment.",
+      "reference": "NEWS-003"
     },
     {
       "category": "editorial",
@@ -40,7 +43,8 @@
       "source": "The Coming of Christ",
       "date": "2026-12-20",
       "timestamp": 1797800400,
-      "summary": "A dedicated page now brings together dated world developments, biblical and historical research, and editorial updates. The news feed is scheduled to refresh daily; reporting is kept distinct from conclusions about prophetic fulfillment."
+      "summary": "A dedicated page now brings together dated world developments, biblical and historical research, and editorial updates. The news feed is scheduled to refresh daily; reporting is kept distinct from conclusions about prophetic fulfillment.",
+      "reference": "BOOK-20261220-001"
     }
   ]
 }
