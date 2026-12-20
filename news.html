@@ -34,7 +34,7 @@
 <header class="site-header"><nav class="nav" aria-label="Main navigation">
 <a class="brand" href="index.html">THE COMING OF CHRIST</a>
 <button class="menu" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
-<div class="navlinks" id="navlinks"><a href="index.html">Home</a><a href="contents.html">Table of Contents</a><a href="reader.html">Reader’s Guide</a><a href="news.html" aria-current="page">News &amp; Updates</a><a href="author.html">About the Author</a></div>
+<div class="navlinks" id="navlinks"><a href="index.html">Home</a><a href="contents.html">Table of Contents</a><a href="reader.html">Reader’s Guide</a><a href="search.html">Search</a><a href="news.html" aria-current="page">News &amp; Updates</a><a href="author.html">About the Author</a></div>
 </nav></header>
 <section class="hero"><p class="eyebrow">Research • Developments • Editorial Record</p><h1>NEWS &amp; UPDATES</h1><p class="subtitle">A continuing record of developments, discoveries, and research relevant to the study of Christ’s return and the Kingdom to come.</p><p class="authorline">The Coming of Christ · Bradley Hobbs</p></section>
 <main class="page">
@@ -45,7 +45,7 @@
 <button class="news-filter" data-filter="research" aria-pressed="false">Biblical &amp; Historical Research</button>
 <button class="news-filter" data-filter="editorial" aria-pressed="false">Book Updates</button>
 </div>
-<div id="news-feed" aria-live="polite"><p class="news-status">Loading the latest entries…</p></div>
+<p class="news-status" id="feed-updated">Checking feed update date…</p><div id="news-feed" aria-live="polite"><p class="news-status">Loading the latest entries…</p></div>
 <section class="news-note"><h2>A careful distinction between events and interpretation</h2>
 <p>World events may raise questions that deserve thoughtful biblical consideration. The appearance of a conflict, political development, natural event, or cultural change does not establish that a particular prophecy has been fulfilled. Each subject must be examined in its historical setting, in the context of the relevant biblical passage, and with attention to credible reporting. Interpretive conclusions will be identified as such rather than presented as established news.</p></section>
 <section class="update-log"><h2>Editorial update record</h2><p>Changes to the manuscript, corrections, added references, and expanded explanations will be recorded here with dates so readers can distinguish new research from the original publication.</p></section>
@@ -58,10 +58,10 @@ function escapeHTML(value){return String(value??'').replace(/[&<>"']/g,c=>({'&':
 function render(filter='all'){
  const shown=entries.filter(item=>filter==='all'||item.category===filter);
  if(!shown.length){feed.innerHTML='<p class="news-status">No entries are available in this category yet. The feed refreshes automatically as new source material becomes available.</p>';return;}
- feed.innerHTML=shown.map(item=>'<article class="news-card"><div class="news-meta">'+escapeHTML(item.label)+' · '+escapeHTML(item.date||'Date unavailable')+' · '+escapeHTML(item.source||'Source')+'</div><h2>'+escapeHTML(item.title)+'</h2><p>'+escapeHTML(item.summary||'Open the original source for the full report.')+'</p><a href="'+escapeHTML(item.link)+'" target="_blank" rel="noopener noreferrer">Read the original source</a></article>').join('');
+ feed.innerHTML=shown.map(item=>'<article class="news-card"><div class="news-meta">'+escapeHTML(item.label)+' · '+escapeHTML(item.date||'Date unavailable')+' · '+escapeHTML(item.source||'Source')+' · Ref. '+escapeHTML(item.reference||'Pending')+'</div><h2>'+escapeHTML(item.title)+'</h2><p>'+escapeHTML(item.summary||'Open the original source for the full report.')+'</p><a href="'+escapeHTML(item.link)+'" target="_blank" rel="noopener noreferrer">Read the original source</a></article>').join('');
 }
 document.querySelectorAll('.news-filter').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.news-filter').forEach(b=>b.setAttribute('aria-pressed','false'));button.setAttribute('aria-pressed','true');render(button.dataset.filter);}));
-fetch('news.json?updated='+Date.now()).then(r=>{if(!r.ok)throw new Error('Feed unavailable');return r.json();}).then(data=>{entries=Array.isArray(data.items)?data.items:[];render();}).catch(()=>{feed.innerHTML='<p class="news-status">The live news feed is temporarily unavailable. Please return later. The research and editorial notes on this page remain available.</p>';});
+fetch('news.json?updated='+Date.now()).then(r=>{if(!r.ok)throw new Error('Feed unavailable');return r.json();}).then(data=>{entries=Array.isArray(data.items)?data.items:[];const stamp=data.updated_utc?new Date(data.updated_utc):null;document.getElementById('feed-updated').textContent=stamp&&!Number.isNaN(stamp.valueOf())?'Feed last refreshed: '+stamp.toLocaleString():'Feed refresh date unavailable';render();}).catch(()=>{feed.innerHTML='<p class="news-status">The live news feed is temporarily unavailable. Please return later. The research and editorial notes on this page remain available.</p>';});
 const menu=document.querySelector('.menu'),links=document.querySelector('.navlinks');if(menu&&links){menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});}
 </script>
 </body></html>
