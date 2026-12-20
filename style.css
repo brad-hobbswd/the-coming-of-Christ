@@ -23,3 +23,5 @@ body{background-color:var(--paper);background-image:radial-gradient(ellipse at 2
 .back{letter-spacing:.08em;text-transform:uppercase;font-size:.78rem}
 .site-footer{border-top:2px solid var(--gold);letter-spacing:.035em}
 @media(max-width:680px){.hero{padding:42px 18px}.paper{padding:28px 21px}.paper p{text-align:left;text-indent:1em}.paper h2{font-size:1.8rem}}
+
+.search-nav{display:inline-flex;align-items:center;justify-content:center;flex:0 0 38px;width:38px;height:38px;margin-left:auto;border:1px solid rgba(217,201,159,.58);border-radius:50%;color:var(--gold-light)!important;text-decoration:none}.search-nav svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.search-nav:hover,.search-nav:focus-visible{background:rgba(255,255,255,.1);outline:2px solid var(--gold-light);outline-offset:3px}@media(max-width:680px){.search-nav{margin:8px 0 0;align-self:flex-start}}
