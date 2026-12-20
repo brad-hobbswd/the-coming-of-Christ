@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Dated news, biblical scholarship, historical discoveries, and editorial updates related to The Coming of Christ by Bradley Hobbs.">
+<meta name="description" content="Website page updates, biblical and historical research, and relevant world developments related to The Coming of Christ by Bradley Hobbs.">
 <meta name="theme-color" content="#101c2b">
 <title>News &amp; Updates | The Coming of Christ</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -11,26 +11,28 @@
 <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <style>
-.news-intro{max-width:780px;margin:0 auto 34px;text-align:center;color:var(--muted);font-size:1.08rem;line-height:1.7}
-.news-section{margin:30px 0 42px}
+.news-intro{max-width:790px;margin:0 auto 34px;text-align:center;color:var(--muted);font-size:1.08rem;line-height:1.7}
+.news-section{margin:30px 0 46px}
 .news-section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:0 0 20px;padding:0 0 13px;border-bottom:2px solid var(--gold)}
 .news-section-head h2{margin:0;color:var(--navy);font:600 clamp(1.55rem,3vw,2rem)/1.15 'Crimson Pro',Georgia,serif}
 .news-section-head p{margin:5px 0 0;color:var(--muted);font:.9rem 'Source Sans 3',sans-serif}
-.news-section-count{color:#80683e;font:700 .76rem 'Source Sans 3',sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.news-section-count{color:#80683e;font:700 .76rem 'Source Sans 3',sans-serif;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
 .news-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.news-card{display:flex;flex-direction:column;min-height:230px;padding:25px 26px;background:var(--white);border:1px solid var(--line);border-top:4px solid var(--gold);box-shadow:0 9px 26px rgba(48,38,20,.07);transition:transform .18s ease,box-shadow .18s ease}
+.news-card{display:flex;flex-direction:column;min-height:235px;padding:25px 26px;background:var(--white);border:1px solid var(--line);border-top:4px solid var(--gold);box-shadow:0 9px 26px rgba(48,38,20,.07);transition:transform .18s ease,box-shadow .18s ease}
+.news-card.external{border-top-color:#71869a}
 .news-card:hover{transform:translateY(-3px);box-shadow:0 13px 30px rgba(48,38,20,.11)}
-.news-meta{font:700 .74rem "Source Sans 3",sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#8a7042;margin-bottom:13px}
-.news-card h3{font:600 1.55rem/1.23 "Crimson Pro",Georgia,serif;color:var(--navy);margin:0 0 11px}
-.news-card p{margin:0 0 20px;color:var(--ink);line-height:1.65}
+.news-meta{font:700 .74rem "Source Sans 3",sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#8a7042;margin-bottom:13px}
+.news-card.external .news-meta{color:#526c82}
+.news-card h3{font:600 1.5rem/1.23 "Crimson Pro",Georgia,serif;color:var(--navy);margin:0 0 11px}
+.news-card p{margin:0 0 20px;color:var(--ink);line-height:1.62;font-size:.98rem}
 .news-card a{margin-top:auto;align-self:flex-start;color:#80683e;font:700 .9rem "Source Sans 3",sans-serif;text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:3px}
+.news-card.external a{color:#405e76;border-color:#71869a}
 .news-card a:hover{text-decoration:none;color:var(--navy)}
-.news-status{text-align:center;color:var(--muted);padding:28px 16px}
+.news-status{text-align:center;color:var(--muted);padding:26px 16px}
 .news-note{margin-top:34px;padding:22px 24px;background:#e9e0cf;border:1px solid var(--line);font-size:.96rem}
 .news-note h2{margin:0 0 8px;color:var(--navy);font:600 1.35rem "Crimson Pro",serif}
-.update-log{margin-top:28px;padding:22px 24px;background:var(--white);border:1px solid var(--line)}
-.update-log h2{margin:0 0 8px;color:var(--navy);font:600 1.35rem "Crimson Pro",serif}
-.update-log p{margin:0}
+.news-note p{margin:0}
+.feed-date{margin:0 0 8px;text-align:center;color:var(--muted);font:.82rem "Source Sans 3",sans-serif}
 @media(max-width:760px){.news-grid{grid-template-columns:1fr}.news-card{min-height:0;padding:22px 20px}.news-card h3{font-size:1.4rem}.news-section-head{align-items:start;flex-direction:column}}
 </style>
 </head>
@@ -40,25 +42,20 @@
 <button class="menu" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
 <div class="navlinks" id="navlinks"><a href="index.html">Home</a><a href="contents.html">Table of Contents</a><a href="reader.html">Reader’s Guide</a><a href="news.html" aria-current="page">News &amp; Updates</a><a href="author.html">About the Author</a><a class="search-nav" href="search.html" aria-label="Search the website" title="Search"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.8" cy="10.8" r="6.6"></circle><path d="m16 16 4.5 4.5"></path></svg></a></div>
 </nav></header>
-<section class="hero"><p class="eyebrow">Book News • Research • Site Updates</p><h1>NEWS &amp; UPDATES</h1><p class="subtitle">A dated record of new material, research notes, manuscript revisions, and developments to this book and its website.</p><p class="authorline">The Coming of Christ · Bradley Hobbs</p></section>
+<section class="hero"><p class="eyebrow">Website Updates • Research • Current Developments</p><h1>NEWS &amp; UPDATES</h1><p class="subtitle">Follow changes to the book website, then explore related biblical research and significant world developments.</p><p class="authorline">The Coming of Christ · Bradley Hobbs</p></section>
 <main class="page">
-<p class="news-intro">This page is devoted exclusively to The Coming of Christ. Follow manuscript developments, new research, editorial revisions, and improvements to the book website. Every entry relates directly to this project.</p>
-
-<p class="news-status" id="feed-updated">Checking feed update date…</p><div id="news-feed" aria-live="polite"><p class="news-status">Loading the latest entries…</p></div>
-<section class="news-note"><h2>Research and editorial standards</h2>
-<p>Updates on this page concern the development of this book and its supporting website. Biblical conclusions will be distinguished from interpretive proposals, and historical sources will be identified carefully. Changes to the manuscript will be recorded so readers can follow the project’s development.</p></section>
-<section class="update-log"><h2>Editorial update record</h2><p>Changes to the manuscript, corrections, added references, and expanded explanations will be recorded here with dates so readers can distinguish new research from the original publication.</p></section>
+<p class="news-intro">This page has two purposes. The first section records changes made to pages and resources within this website. The second gathers outside reporting and research relevant to the biblical, historical, and world context examined in this book. News coverage is presented as information for consideration, not as proof that a particular prophecy has been fulfilled.</p>
+<p class="feed-date" id="feed-updated">Checking the latest update…</p>
+<div id="news-feed" aria-live="polite"><p class="news-status">Loading the latest entries…</p></div>
+<section class="news-note"><h2>Reading news alongside biblical prophecy</h2><p>Current events and historical discoveries can provide context for study, but headlines do not establish prophetic fulfillment. Each report should be considered according to its evidence, source, date, and the biblical passages being examined. Interpretive conclusions remain distinct from reported facts.</p></section>
 </main>
 <footer class="site-footer"><strong>THE COMING OF CHRIST</strong><br>A Biblical History of His Return, the Resurrection, and the Kingdom to Come<br>© Bradley Hobbs</footer>
 <script>
 const feed=document.getElementById('news-feed');
-let entries=[];
-function escapeHTML(value){return String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
-function render(){
- const cards=entries.map(item=>'<article class="news-card"><div class="news-meta">'+escapeHTML(item.label||'Project Update')+' · '+escapeHTML(item.date||'Date unavailable')+' · Ref. '+escapeHTML(item.reference||'Pending')+'</div><h3>'+escapeHTML(item.title)+'</h3><p>'+escapeHTML(item.summary||'See the related page for further information.')+'</p><a href="'+escapeHTML(item.link||'index.html')+'">Explore this update</a></article>').join('');
- feed.innerHTML=cards?'<section class="news-section" aria-labelledby="project-updates-heading"><header class="news-section-head"><div><h2 id="project-updates-heading">Project Updates</h2><p>Developments connected directly to this book and its website.</p></div><span class="news-section-count">'+entries.length+' update'+(entries.length===1?'':'s')+'</span></header><div class="news-grid">'+cards+'</div></section>':'<p class="news-status">New project updates will appear here as the manuscript and website develop.</p>';
-}
-fetch('news.json?updated='+Date.now()).then(r=>{if(!r.ok)throw new Error('Update record unavailable');return r.json();}).then(data=>{entries=Array.isArray(data.items)?data.items:[];const stamp=data.updated_utc?new Date(data.updated_utc):null;document.getElementById('feed-updated').textContent=stamp&&!Number.isNaN(stamp.valueOf())?'Project record last updated: '+stamp.toLocaleString():'Project record date unavailable';render();}).catch(()=>{feed.innerHTML='<p class="news-status">The project update record is temporarily unavailable. Please return shortly.</p>';});
+function esc(value){return String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function card(item,external){const safeLink=esc(item.link||'index.html');const meta=[item.label||(external?'Related News':'Website Update'),item.date||'Date unavailable',external?(item.source||'External source'):(item.reference||'Project record')].join(' · ');return '<article class="news-card '+(external?'external':'')+'"><div class="news-meta">'+esc(meta)+'</div><h3>'+esc(item.title)+'</h3><p>'+esc(item.summary||'Open the source for further information.')+'</p><a href="'+safeLink+'" '+(external?'target="_blank" rel="noopener noreferrer"':'')+'>'+(external?'Read the original report':'View the page update')+'</a></article>';}
+function section(id,title,description,items,external){const cards=items.map(x=>card(x,external)).join('');return '<section class="news-section" aria-labelledby="'+id+'"><header class="news-section-head"><div><h2 id="'+id+'">'+title+'</h2><p>'+description+'</p></div><span class="news-section-count">'+items.length+' entr'+(items.length===1?'y':'ies')+'</span></header>'+(cards?'<div class="news-grid">'+cards+'</div>':'<p class="news-status">No entries are available at the moment. New items will appear when the feed refreshes.</p>')+'</section>';}
+fetch('news.json?updated='+Date.now()).then(r=>{if(!r.ok)throw new Error('Update record unavailable');return r.json();}).then(data=>{const items=Array.isArray(data.items)?data.items:[];const project=items.filter(x=>x.category==='project');const related=items.filter(x=>x.category==='research'||x.category==='world');feed.innerHTML=section('website-page-updates','Website Page Updates','Changes made within The Coming of Christ website only.',project,false)+section('related-news-research','Related News &amp; Research','External reporting on biblical and historical research, archaeology, manuscripts, and relevant world developments.',related,true);const stamp=data.updated_utc?new Date(data.updated_utc):null;document.getElementById('feed-updated').textContent=stamp&&!Number.isNaN(stamp.valueOf())?'Feed last refreshed: '+stamp.toLocaleString():'Feed refresh date unavailable';}).catch(()=>{feed.innerHTML='<p class="news-status">The news record is temporarily unavailable. Please return shortly.</p>';});
 const menu=document.querySelector('.menu'),links=document.querySelector('.navlinks');if(menu&&links){menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});}
 </script>
 </body></html>
