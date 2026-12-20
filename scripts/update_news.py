@@ -25,7 +25,7 @@ FEEDS = [
 
 def clean_text(value):
     value = unescape(re.sub(r"<[^>]+>", " ", value or ""))
-    return re.sub(r"\\s+", " ", value).strip()
+    return re.sub(r"\s+", " ", value).strip()
 
 def project_updates():
     """Build first-party update cards from recent commits to this repository."""
@@ -36,7 +36,7 @@ def project_updates():
     updates = []
     seen = set()
     for line in log.splitlines():
-        parts = line.split("\\x1f", 2)
+        parts = line.split("\x1f", 2)
         if len(parts) != 3:
             continue
         sha, date, subject = parts
@@ -56,10 +56,7 @@ def project_updates():
             continue
         seen.add(sha)
         page = next((p for p in relevant if p.endswith(".html")), None)
-        if page:
-            link = SITE + page
-        else:
-            link = SITE
+        link = SITE + page if page else SITE
         names = ", ".join(Path(p).name for p in relevant[:4])
         extra = f" and {len(relevant) - 4} more file(s)" if len(relevant) > 4 else ""
         updates.append({
@@ -152,7 +149,7 @@ def main():
         "items": updates + unique_related,
     }
     Path("news.json").write_text(
-        json.dumps(payload, ensure_ascii=False, indent=2) + "\\n",
+        json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8"
     )
     print(f"Wrote {len(updates)} automatic website updates and {len(unique_related)} related news items.")
