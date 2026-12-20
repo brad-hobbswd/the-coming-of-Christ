@@ -1,0 +1,24 @@
+.news-intro{max-width:790px;margin:0 auto 34px;text-align:center;color:var(--muted);font-size:1.08rem;line-height:1.7}
+.news-section{margin:30px 0 46px}
+.news-section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:0 0 20px;padding:0 0 13px;border-bottom:2px solid var(--gold)}
+.news-section-head h2{margin:0;color:var(--navy);font:600 clamp(1.55rem,3vw,2rem)/1.15 'Crimson Pro',Georgia,serif}
+.news-section-head p{margin:5px 0 0;color:var(--muted);font:.9rem 'Source Sans 3',sans-serif}
+.news-section-count{color:#80683e;font:700 .76rem 'Source Sans 3',sans-serif;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.news-card{display:flex;flex-direction:column;min-height:235px;padding:25px 26px;background:var(--white);border:1px solid var(--line);border-top:4px solid var(--gold);box-shadow:0 9px 26px rgba(48,38,20,.07);transition:transform .18s ease,box-shadow .18s ease}
+.news-card.external{border-top-color:#71869a}
+.news-card:hover{transform:translateY(-3px);box-shadow:0 13px 30px rgba(48,38,20,.11)}
+.news-meta{font:700 .74rem "Source Sans 3",sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#8a7042;margin-bottom:13px}
+.news-card.external .news-meta{color:#526c82}
+.news-card h3{font:600 1.5rem/1.23 "Crimson Pro",Georgia,serif;color:var(--navy);margin:0 0 11px}
+.news-card p{margin:0 0 20px;color:var(--ink);line-height:1.62;font-size:.98rem}
+.news-card a{margin-top:auto;align-self:flex-start;color:#80683e;font:700 .9rem "Source Sans 3",sans-serif;text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:3px}
+.news-card.external a{color:#405e76;border-color:#71869a}
+.news-card a:hover{text-decoration:none;color:var(--navy)}
+.news-status{text-align:center;color:var(--muted);padding:26px 16px}
+.news-note{margin-top:34px;padding:22px 24px;background:#e9e0cf;border:1px solid var(--line);font-size:.96rem}
+.news-note h2{margin:0 0 8px;color:var(--navy);font:600 1.35rem "Crimson Pro",serif}
+.news-note p{margin:0}
+.feed-date{margin:0 0 8px;text-align:center;color:var(--muted);font:.82rem "Source Sans 3",sans-serif}
+@media(max-width:980px){.news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.news-grid{grid-template-columns:1fr}.news-card{min-height:0;padding:22px 20px}.news-card h3{font-size:1.4rem}.news-section-head{align-items:start;flex-direction:column}}
