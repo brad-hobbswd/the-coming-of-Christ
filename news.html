@@ -16,8 +16,8 @@
 .news-filter{font:600 .86rem "Source Sans 3",sans-serif;padding:9px 15px;border:1px solid var(--gold);background:transparent;color:var(--navy);border-radius:3px;cursor:pointer}
 .news-filter[aria-pressed="true"]{background:var(--navy);color:#fff}
 .news-meta{font:600 .76rem "Source Sans 3",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8a7042;margin-bottom:8px}
-.news-card{padding:24px 26px;margin:0 0 17px;background:var(--white);border:1px solid var(--line);border-left:3px solid var(--gold);box-shadow:0 7px 22px rgba(48,38,20,.045)}
-.news-card h2{font:600 1.5rem/1.25 "Crimson Pro",Georgia,serif;color:var(--navy);margin:0 0 9px}
+.news-section{margin:34px 0 42px}.news-section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:0 0 16px;padding:0 0 12px;border-bottom:2px solid var(--gold)}.news-section-head h2{margin:0;color:var(--navy);font:600 clamp(1.55rem,3vw,2rem)/1.15 'Crimson Pro',Georgia,serif}.news-section-head p{margin:4px 0 0;color:var(--muted);font:.88rem 'Source Sans 3',sans-serif}.news-section-count{color:#80683e;font:700 .76rem 'Source Sans 3',sans-serif;letter-spacing:.08em;text-transform:uppercase}.news-card{padding:24px 26px;margin:0 0 17px;background:var(--white);border:1px solid var(--line);border-left:3px solid var(--gold);box-shadow:0 7px 22px rgba(48,38,20,.045)}
+.news-card h3{font:600 1.5rem/1.25 "Crimson Pro",Georgia,serif;color:var(--navy);margin:0 0 9px}
 .news-card p{margin:0 0 12px}
 .news-card a{color:#80683e;font:700 .9rem "Source Sans 3",sans-serif;text-decoration:none}
 .news-card a:hover{text-decoration:underline}
@@ -27,7 +27,7 @@
 .update-log{margin-top:28px;padding:22px 24px;background:var(--white);border:1px solid var(--line)}
 .update-log h2{margin:0 0 8px;color:var(--navy);font:600 1.35rem "Crimson Pro",serif}
 .update-log p{margin:0}
-@media(max-width:680px){.news-card{padding:20px 18px}.news-card h2{font-size:1.35rem}}
+@media(max-width:680px){.news-card{padding:20px 18px}.news-card h3{font-size:1.35rem}.news-section-head{align-items:start;flex-direction:column}}
 </style>
 </head>
 <body>
@@ -55,10 +55,11 @@
 const feed=document.getElementById('news-feed');
 let entries=[];
 function escapeHTML(value){return String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+const categories=[{id:'world',title:'World Developments',description:'Current reporting on international events and developments.'},{id:'research',title:'Biblical & Historical Research',description:'Discoveries, scholarship, manuscripts, and historical context.'},{id:'editorial',title:'Book & Publication Updates',description:'Manuscript revisions, editorial notes, and publication announcements.'}];
 function render(filter='all'){
- const shown=entries.filter(item=>filter==='all'||item.category===filter);
- if(!shown.length){feed.innerHTML='<p class="news-status">No entries are available in this category yet. The feed refreshes automatically as new source material becomes available.</p>';return;}
- feed.innerHTML=shown.map(item=>'<article class="news-card"><div class="news-meta">'+escapeHTML(item.label)+' · '+escapeHTML(item.date||'Date unavailable')+' · '+escapeHTML(item.source||'Source')+' · Ref. '+escapeHTML(item.reference||'Pending')+'</div><h2>'+escapeHTML(item.title)+'</h2><p>'+escapeHTML(item.summary||'Open the original source for the full report.')+'</p><a href="'+escapeHTML(item.link)+'" target="_blank" rel="noopener noreferrer">Read the original source</a></article>').join('');
+ const chosen=categories.filter(group=>filter==='all'||group.id===filter);
+ const sections=chosen.map(group=>{const items=entries.filter(item=>item.category===group.id);if(!items.length)return '';const cards=items.map(item=>'<article class="news-card"><div class="news-meta">'+escapeHTML(item.label)+' · '+escapeHTML(item.date||'Date unavailable')+' · '+escapeHTML(item.source||'Source')+' · Ref. '+escapeHTML(item.reference||'Pending')+'</div><h3>'+escapeHTML(item.title)+'</h3><p>'+escapeHTML(item.summary||'Open the original source for the full report.')+'</p><a href="'+escapeHTML(item.link)+'" target="_blank" rel="noopener noreferrer">Read the original source</a></article>').join('');return '<section class="news-section" aria-labelledby="section-'+group.id+'"><header class="news-section-head"><div><h2 id="section-'+group.id+'">'+group.title+'</h2><p>'+group.description+'</p></div><span class="news-section-count">'+items.length+' entr'+(items.length===1?'y':'ies')+'</span></header>'+cards+'</section>';}).join('');
+ feed.innerHTML=sections||'<p class="news-status">No entries are available in this category yet. The feed refreshes automatically as new source material becomes available.</p>';
 }
 document.querySelectorAll('.news-filter').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.news-filter').forEach(b=>b.setAttribute('aria-pressed','false'));button.setAttribute('aria-pressed','true');render(button.dataset.filter);}));
 fetch('news.json?updated='+Date.now()).then(r=>{if(!r.ok)throw new Error('Feed unavailable');return r.json();}).then(data=>{entries=Array.isArray(data.items)?data.items:[];const stamp=data.updated_utc?new Date(data.updated_utc):null;document.getElementById('feed-updated').textContent=stamp&&!Number.isNaN(stamp.valueOf())?'Feed last refreshed: '+stamp.toLocaleString():'Feed refresh date unavailable';render();}).catch(()=>{feed.innerHTML='<p class="news-status">The live news feed is temporarily unavailable. Please return later. The research and editorial notes on this page remain available.</p>';});
