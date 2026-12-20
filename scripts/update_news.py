@@ -1,4 +1,5 @@
 import json
+import hashlib
 import re
 import urllib.parse
 import urllib.request
@@ -49,6 +50,7 @@ def main():
                     date, timestamp = "", 0
                 items.append({
                     "category": category, "label": label, "title": title,
+                    "reference": "NEWS-" + hashlib.sha256(link.encode("utf-8")).hexdigest()[:8].upper(),
                     "link": link, "source": source, "date": date,
                     "timestamp": timestamp, "summary": summary[:520]
                 })
@@ -56,6 +58,7 @@ def main():
             print(f"Feed unavailable for {query!r}: {exc}")
     items.extend([{
         "category": "editorial", "label": "Book Updates",
+        "reference": "BOOK-20261220-001",
         "title": "News & Updates page and daily research feed introduced",
         "link": "https://brad-hobbswd.github.io/the-coming-of-christ/",
         "source": "The Coming of Christ", "date": "2026-12-20",
