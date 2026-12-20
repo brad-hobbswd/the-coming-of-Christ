@@ -29,7 +29,7 @@ def section_for(filename):
         return "Front Matter & Reading Guide"
     if name.startswith("chap"):
         try:
-            number = int(re.search(r"chap(\\d+)", name).group(1))
+            number = int(re.search(r"chap(\d+)", name).group(1))
         except (AttributeError, ValueError):
             return "Main Book"
         if number <= 3: return "Part One · The Promise of His Coming"
