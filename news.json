@@ -1,38 +1,11 @@
 {
-  "updated_utc": "2026-12-20T23:50:17.056698+00:00",
-  "notice": "Website updates concern only The Coming of Christ. Related news is external reporting on biblical and historical research and relevant world developments. Headlines are not presented as proof of prophetic fulfillment.",
+  "updated_utc": "2026-12-20T23:53:00.137838+00:00",
+  "notice": "Website updates are generated from commits to The Coming of Christ only. Related news is external reporting on biblical and historical research and relevant world developments. Headlines are not presented as proof of prophetic fulfillment.",
   "feed_status": [
     "research: 8",
     "world: 8"
   ],
   "items": [
-    {
-      "category": "project",
-      "label": "Website & Search",
-      "reference": "BOOK-20261220-002",
-      "title": "The complete book search index is available",
-      "link": "https://brad-hobswd.github.io/the-coming-of-christ/search.html",
-      "date": "2026-12-20",
-      "summary": "The search index was successfully rebuilt and deployed with 35 book and website pages indexed. Readers can search the project’s chapters, appendices, reading guide, and supporting pages."
-    },
-    {
-      "category": "project",
-      "label": "Website Design",
-      "reference": "BOOK-20261220-003",
-      "title": "News & Updates redesigned with two distinct sections",
-      "link": "https://brad-hobswd.github.io/the-coming-of-christ/news.html",
-      "date": "2026-12-20",
-      "summary": "The page now places updates to this website first, followed by separate cards for related biblical and historical research and relevant world developments. Updates from other personal websites are excluded."
-    },
-    {
-      "category": "project",
-      "label": "Book & Publication",
-      "reference": "BOOK-20261220-001",
-      "title": "A dedicated project update record introduced",
-      "link": "https://brad-hobswd.github.io/the-coming-of-christ/",
-      "date": "2026-12-20",
-      "summary": "A dated record tracks developments connected to The Coming of Christ. Project updates remain separate from outside reporting so readers can distinguish work on the book from current news."
-    },
     {
       "category": "research",
       "label": "Biblical & Historical Research",
@@ -40,7 +13,7 @@
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS2NDaW12Y0RGeGtsT1pycmZSMTNxbjhvNWtwTjVrZ3dtLUxadkNtTGNRaWdTWHpiR25Yc2xxRDloWTA1NHNteE5nZGxDbFFzN3hIcE5YV216ejJXeUJEXzVhR1B0d1pXSFNEVk43QjFLbHNBQ244ZkFYYXJsZXRIcG9DOVdzTjYydjVuM0hreHFNbWZ3SEpqcWNtUUZPOV9SYjRaSkNyeDQ?oc=5",
       "date": "2026-10-21",
       "source": "Harvest.org",
-      "summary": "Does Archaeology Prove the Bible Is True? What Dinesh D’Souza Discovered. Harvest.org"
+      "summary": "Does Archaeology Prove the Bible Is True? What Dinesh D’Souza Discovered.    Harvest.org"
     },
     {
       "category": "research",
@@ -49,7 +22,7 @@
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNjFQZkFVTUFOWGs3MzJxM3dMSFkwaUxaejByWWN3TkpNS2lpSmdFUWstMmZHN1lyQTFyVFpRSlF4bm1oNXYtUjAzTUtWbXBGTnBONEs5RENBeUtNN0hhWGF6UGdCM0M5ZHdfczIwTV9maERsUUp6WXJYNTAzVWhlVXZrV2lFWFJfMWVvamZfOFZhQQ?oc=5",
       "date": "2026-03-25",
       "source": "Armstrong Institute of Biblical Archaeology",
-      "summary": "The Dead Sea Scrolls: Interview With Alexander Schick Armstrong Institute of Biblical Archaeology"
+      "summary": "The Dead Sea Scrolls: Interview With Alexander Schick    Armstrong Institute of Biblical Archaeology"
     },
     {
       "category": "research",
@@ -58,7 +31,7 @@
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53RTNOMzJJRDB6R3RwMzg0S2ttTENGY24zc0Y0VGhrSWx3RnUya18xSWVXMlVXWlFqTV9NeXlJSkhoeF9LS3ljQ1cydkJPc19CX2tEOE9PRTllMi1zb3NyY0lZc19qbWtZTXdEUmRaTmpGb3dLQVdkdU5TX01xVHM?oc=5",
       "date": "2026-11-17",
       "source": "chimesnewspaper.com",
-      "summary": "Unrolling the history of Scripture chimesnewspaper.com"
+      "summary": "Unrolling the history of Scripture    chimesnewspaper.com"
     },
     {
       "category": "research",
@@ -67,7 +40,7 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYlNNa29QbWhOU1lBajd1cEhTcG9LenlvcU9CZmt3d0JHeHluQmlSV0N0SnM0MWhTRU9ta1ZjZmFFdzR6SzJjOUNnbjNMS0JkdFk5aE1ISjkySk1weGc2VDVSMGlCaGloendZeWxVQzF3dXdkSk42YUF3N2Faa3h0WlNGR3Yxazhvb2RTTFhB0gGTAUFVX3lxTFBaWlR2ek1XLWJtUXlreUxLeHN6ejFFaXhDaVZzSTVJejNuVTlPTE5HLVh5TGJMb0JHOUxncFhSWGV4NUw1QjMwU3JVRFRjOEJvMnFiZXNrWlc2YnppUjlyYkJENXNkZzdUbTdkQlY3ZnJQbDNKTUdZMHJna3hpaFdteVZYZVY1X3F4WGJMOHlmVVJMZw?oc=5",
       "date": "2026-08-19",
       "source": "Fox News",
-      "summary": "The undisputed answer to Israel’s legitimacy: The Dead Sea Scrolls Fox News"
+      "summary": "The undisputed answer to Israel’s legitimacy: The Dead Sea Scrolls    Fox News"
     },
     {
       "category": "research",
@@ -76,7 +49,7 @@
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdXUyaFpvYmJNOWl3a0VyTnd5TzNWWXZYd2wwa1Jmc0o0bUpscVVQbDdRdUMzRlF4bEF4eTduazdLTTd0QkFkNEt3VnZlTFhOSXlycmpKUS13WXN2bU9hR041OEFFakpKQVE4bUNWVnd1R1Z6QXJVNWhIT3RlV3A4SXdWRUtZb1prNUpIOHBUUV9KZDJzRmsyQlI4UjY5YXI5SGZtdmVWS1VvTUdoX3ZWZXNkSW0tZU01LU1ZYVdZX1pnSlND?oc=5",
       "date": "2026-11-22",
       "source": "Britannica",
-      "summary": "What connections have scholars identified between the Dead Sea Scrolls and early Christianity? Britannica"
+      "summary": "What connections have scholars identified between the Dead Sea Scrolls and early Christianity?    Britannica"
     },
     {
       "category": "research",
@@ -85,7 +58,7 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbDJLSWdrRUt5UFkwdWhDNUxneGZoTFB3ZlZ4UkJLZ1luTEE4bTlUY2xZOHE4dlhJNjFMa1FPWHJBZXNpMVIzbEN6aHZLZFNSMm5nLTRHWmpPS2YwWlU4cUYwajNYNHhRVnVLc3VRX2dTX25YVU10UlpFbDdyWjJpUy1McVVrNkVod2pKMEJFM3FPMmZjajJZQlNlODI2NEhvMVJDWjJGYWZqQ0dVNGdSLTd3MA?oc=5",
       "date": "2026-05-15",
       "source": "Associates For Biblical Research",
-      "summary": "Digging For Truth-Episode 4: Daniel-Prophet Or Pretender? Associates For Biblical Research"
+      "summary": "Digging For Truth-Episode 4: Daniel-Prophet Or Pretender?    Associates For Biblical Research"
     },
     {
       "category": "research",
@@ -94,7 +67,7 @@
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ2FvVG4xRmlQdkdlODFReG81c1lyYWtkVWRzZ3RIeEVsUXItSXh5M21icC05c0FhYUc0Q1dJWW9fRVlsb2JkbFBDX0xWZ1pzbHY5aklzT2d3R2hCdHRxVWp1NUItbW5vMVJ4UjFrZ01Vb20taEZMR1VRSXF2YkVjTXpxdjJTMExoSk5CWnZES2dCZw?oc=5",
       "date": "2026-08-24",
       "source": "CBN.com",
-      "summary": "The Archaeological Discoveries Bringing Us Face-to-Face with Jesus CBN.com"
+      "summary": "The Archaeological Discoveries Bringing Us Face-to-Face with Jesus    CBN.com"
     },
     {
       "category": "research",
@@ -103,79 +76,79 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYN1EwendWRVhaNFZ2eXFjYXNYbWQyN2UzU19OdnBFTVdmNFRpMmo2Mjl1TUhiUVdKb1VIeXhISVpCWFJjZzlnWkZDaDhDNjFvWTh1aG9PeUtzQXlzbWFtU0Q4Y0pFQVZwYzZGdA?oc=5",
       "date": "2026-10-20",
       "source": "Aish.com",
-      "summary": "10 Important Biblical Archaeological Finds Aish.com"
+      "summary": "10 Important Biblical Archaeological Finds    Aish.com"
     },
     {
       "category": "world",
       "label": "World Developments",
-      "title": "Interview – Nora Maher - E-International Relations",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MQi1xdVNVcGZqalFnajZrQlNIUEp3ZUh1TjY1Ny01R3o4YktOQVlzM1EyTmk1eDZMSnV2S2dpWklaS2lsNlB4cDl3cGMwSXJhaE1hUW1B?oc=5",
-      "date": "2026-12-17",
-      "source": "E-International Relations",
-      "summary": "Interview – Nora Maher E-International Relations"
-    },
-    {
-      "category": "world",
-      "label": "World Developments",
-      "title": "Arab League Chief, EU Parliament's Delegation Discuss Regional Developments - Sada Elbalad English",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNajFSQjl4eTFBZV9qVUo4SXRJOEZucE94YV80SjQ1Z2pqbHJrUm1rMXlGTTJiTFFnbnIzWEJ4TkF2LUhzQ0tOVTZlMG5KeUpNUFhFZlJzUmtQNDVrTVl5VkV1WFFwSWRLVVBKTmlROHI4NUpta2pES0JCcU01YndSM2M5WlFFN0pMam5ndWUzcC1xV1Vk?oc=5",
+      "title": "French foreign minister confronts diplomatic differences on fence-mending visit to Israel - France 24",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLVFCVnA5T1dDOW9FMzhlbHJCVFI3aVFONTQ0cXh5TnBvXzc5T2l0Y1NvTnhnSTlrdzMxV09wM0FZN1E1YTlhNERfXzgyZTBBTWJkYVhBTWx6UENDazBtc0Eyd0h6alZ1UERhdnNDVWstWmtKTi15eUZlWTQ2ZVNFRFBIRHQxT3BhaXN2YmNZN1BwaGg5R3hvMUFjTEhseUQyVUQ4N2pTYkpycmdHM0t4ZkZTR2h4UkZOZzkzSmxlamg?oc=5",
       "date": "2026-12-20",
-      "source": "Sada Elbalad English",
-      "summary": "Arab League Chief, EU Parliament's Delegation Discuss Regional Developments Sada Elbalad English"
-    },
-    {
-      "category": "world",
-      "label": "World Developments",
-      "title": "Israel at a Crossroads: What Should We Expect from a Government Led by Gadi Eisenkot? - CSIS | Center for Strategic and International Studies",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLVZoSHBkczVxc1dWeHFtNDJMZDdQLV9FRnNUWXMzc052aTZEMFduTGpUNEJNWHAwNnN6MXdZbVJMVWVJbVJxQ2MyT19STFRaX2VXTzUyNU9wT01Ha2tUWGprM1Z1czYteDZEUnJDTENzT09QVUxLcVJJSWFXcUZaeExZaEE3eE9MS3FCdHZyRlJITkd2QU5zZ3BuRi12UnM?oc=5",
-      "date": "2026-12-03",
-      "source": "CSIS | Center for Strategic and International Studies",
-      "summary": "Israel at a Crossroads: What Should We Expect from a Government Led by Gadi Eisenkot? CSIS | Center for Strategic and International Studies"
-    },
-    {
-      "category": "world",
-      "label": "World Developments",
-      "title": "New Israel FM vows to restore diplomatic relations and address Palestinian suffering - France 24",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOGUwUUJwXzl4Sk9GRld5MTJNVW9IT0wwODdxbFVxTTRqTmRieldkNkZtbmVicE5wVER6OV9OS0FlOWtmMy1rdlh0YjRJZm5OVVBYcHRTMGY5X1ZNb0VMVFRtVGpVZlh2YVhVUFVMUjFVaXV1czByRmd6WmUxUFlHYlVSN2ZvOFNoa0FURjRfNGxPRXdhTm9FbS1CYWk0b205NXZEeU5icHY5TllYa1BOT0tIUjN1TDJ2cVZmX1BEaWVia1FSd1NJdjF6UUVlQQ?oc=5",
-      "date": "2026-12-13",
       "source": "France 24",
-      "summary": "New Israel FM vows to restore diplomatic relations and address Palestinian suffering France 24"
+      "summary": "French foreign minister confronts diplomatic differences on fence-mending visit to Israel    France 24"
     },
     {
       "category": "world",
       "label": "World Developments",
-      "title": "Foreign Minister Discusses Strengthening Bilateral Relations and Regional Developments with the UK Minister of State for the Middle East – Ministry of Foreign Affairs of the Republic of IRAQ - وزارة الخارجية العراقية",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9Yc1lmcUJJXzhJWTJuMDlLOFhRUkhXbGw5OVloNUZHSnFoNWU0ZlExSUdYY1IxU1BkaVpuU1QyaTZIQ2l6aEE?oc=5",
-      "date": "2026-12-05",
-      "source": "وزارة الخارجية العراقية",
-      "summary": "Foreign Minister Discusses Strengthening Bilateral Relations and Regional Developments with the UK Minister of State for the Middle East – Ministry of Foreign Affairs of the Republic of IRAQ وزارة الخارجية العراقية"
+      "title": "Gadi Eisenkot must seize the moment for Israel and win back the West - The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6WkNTcDhvTGU3Z240Uk5oM2FnSzBZV2l4LTJERGpKakpscTBUNU5EXzl5ajFhMVF0RFhwbEdvLXZENEN3dTNuaXFhSXVHajhiX0dTaXJ1Zw?oc=5",
+      "date": "2026-12-18",
+      "source": "The Jerusalem Post",
+      "summary": "Gadi Eisenkot must seize the moment for Israel and win back the West    The Jerusalem Post"
     },
     {
       "category": "world",
       "label": "World Developments",
-      "title": "Israel’s Election Had No Clear Winner. What Comes Next for the Region? - Carnegie Endowment for International Peace",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVldqX1lrUGVGdm9MNEZYV2dmOE5zVVFHRHJ1eE96ZjhYb2VZN0NJLXRPNkFIVGwtUEhXck5ieGNOM2R2VXZ1RWxjVjBLbFQ4NXB5ZV83eWxMMFp5eElsT3o2Q20wY0pIV212VF9xM3hlNW5QVlYxOFNqN2JjY2plTTBMV2xDV1k2cnJqQkU1YVVOX2toMk5mWk5B?oc=5",
-      "date": "2026-10-28",
-      "source": "Carnegie Endowment for International Peace",
-      "summary": "Israel’s Election Had No Clear Winner. What Comes Next for the Region? Carnegie Endowment for International Peace"
+      "title": "Lapid trades accusations with French FM in Jerusalem as countries look to mend ties - The Times of Israel",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbS1JMG45WGdueEMtYi1VSTRZemk5X2t2bVBtcHpfQUh6cDhzWlJ6aTcxUXNGa0JERHh3cWR1VjBZa3RBbFFDX2t6RFBVYlk3OEo0N0Q2OE5OeXVHaFRFdGtUempTRElDQ3RQNEVjdW9RTGo0NnNHWmxGR2JhS3Z2cDQxc2h4aHIzVDl3TWZBUXlnQ21vQUhPWFJSRk1hbGpLSlhHQ3hYRU9VeV9GSHQ3TGdZQljSAboBQVVfeXFMTXB0VUhwa3h6cUJrYXBMblExUXJ6Y2RGdFc3NS03REp3blVaQUMwOWN4dHB5bUhtdVlJeVB5V0V6eG5SWWU0SDctNFY1dV8yQlRkVEJZYTdhcEl4TTNxUGI2dnRzTjh3WE9SSkpYZkNtckh4cGgwNUcwNjhYVXE5SXlCVGpYX0M5MUljb3hpTGFPZTNYcEkwaEgxdzNYSnBhV19qTDQ4eWNHUnpxVUpGcFM2VFlfLUJTTTRR?oc=5",
+      "date": "2026-12-20",
+      "source": "The Times of Israel",
+      "summary": "Lapid trades accusations with French FM in Jerusalem as countries look to mend ties    The Times of Israel"
     },
     {
       "category": "world",
       "label": "World Developments",
-      "title": "The Fantasy of a Turkish Middle East - Foreign Affairs",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Xa0xRd19STUk2S2JNbTVNZUw4QThNaUsxYzlHbVBGM1RWMk9EM0VqZ3BnTld5NE1QS1RpTzVrZldVUEhqWF84dlFVbjlDdXNuUDNWaUwyRE1VdjdIYVhkRWRjLVlUektST2JnMU5hX2g2aWc?oc=5",
-      "date": "2026-11-17",
-      "source": "Foreign Affairs",
-      "summary": "The Fantasy of a Turkish Middle East Foreign Affairs"
+      "title": "Middle East on Edge: Israel-Syria Crisis Erupts, Iran Raises Stakes, Trump Pushes for Peace - CBN.com",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPODBYZlhYRnhjcEoyMjVLZ3BUdmQxbk93WFlBaDdUdF9pZHZjeUFySC01T0R6RTdZNUN1TVpSRGN4enpOeFRGR2ZLb1NtbEtTRDl1b2pZOWJWSXJIMk93X0I3ZzM3QnV1WjZFbzJVbHA4N1hIYllXWEFZeDl3eVBNVE9pUTBXT0w3VXctV3UtNDRGV2NVZmwwUnI3ckxZNF9oM01Rak5VcEY3d1Nsc3c?oc=5",
+      "date": "2026-12-17",
+      "source": "CBN.com",
+      "summary": "Middle East on Edge: Israel-Syria Crisis Erupts, Iran Raises Stakes, Trump Pushes for Peace    CBN.com"
     },
     {
       "category": "world",
       "label": "World Developments",
-      "title": "R4, E4 blocs stress need to safeguard freedom of navigation to protect supply chains, energy security in Berlin meeting - The Express Tribune",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNm1uY3pYWDNfMHhjWEdBb3FwSFgyd0x5UEotdnhpR1NqQVpkVlpZZWJOcEV4YXJaWTFjd3lnVFVEQ3VSNG1LOVd2VW1PMkFBeEs3cWxSRVJEeWFlaHFZeXdCSElUZ0NYcXBnVTZtaTMwYnIwN1F5MUJGYng0VWpSVEtSdE1TTnJfNl9YRl81bkxYem1SVW5GS29rd3F2VDg5VS1mdzUtdWVJQjBhREpJ?oc=5",
+      "title": "A diplomatic breeze is blowing through Israel, but there's no change in the weather - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR3JLRTNlRmJDM2h1WVJudEJsdHBJVTA0bHZfUUNrVVhMXzU4elN4aHJ2dG1tYlhDdVBzekIyVF9ZVFJyeGV5Tk05RzNaQ3NOeWhLa0tXd20wa1BEV2ctd2FUcVRaZXRZS2M0WERHVFA3MWJhbDhQdVZmbV9sYm02ekp2VUxuczZIOVRaVjRiUG81OEt0dzhTa0xvUDl2ME0t?oc=5",
+      "date": "2026-12-18",
+      "source": "Yahoo",
+      "summary": "A diplomatic breeze is blowing through Israel, but there's no change in the weather    Yahoo"
+    },
+    {
+      "category": "world",
+      "label": "World Developments",
+      "title": "Diplomacy under fire: Gideon Sa'ar on Iran, Europe, and the battles Israel cannot afford to lose - The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83Z3RDaUNRUGVQeEd4cV9sWjVMdW1wTGQ1TlNINUVBRElmWEJkay0tb292R09FWTlSc0U1QktDMUQzQ2VIZ1NybDdkSzlKNWhvTzVkXzdWRE9IT2Zz?oc=5",
+      "date": "2026-12-18",
+      "source": "The Jerusalem Post",
+      "summary": "Diplomacy under fire: Gideon Sa'ar on Iran, Europe, and the battles Israel cannot afford to lose    The Jerusalem Post"
+    },
+    {
+      "category": "world",
+      "label": "World Developments",
+      "title": "FM Yair Lapid must not turn Israel's diplomatic reset into an apology tour - opinion - The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lQzBaRXczY2pYMElTVDFMSG5MLUhkcTlFVHF2ZWxMMlhtVHA2cjZFZDVscmJqVzJ4RFJ3My1WSWdORVo3cmlLeUdzQy1NMHFieUF6T1hsWQ?oc=5",
       "date": "2026-12-19",
-      "source": "The Express Tribune",
-      "summary": "R4, E4 blocs stress need to safeguard freedom of navigation to protect supply chains, energy security in Berlin meeting The Express Tribune"
+      "source": "The Jerusalem Post",
+      "summary": "FM Yair Lapid must not turn Israel's diplomatic reset into an apology tour - opinion    The Jerusalem Post"
+    },
+    {
+      "category": "world",
+      "label": "World Developments",
+      "title": "Can Gadi Eisenkot repair Israel's diplomatic ties with Europe, Arab world? - The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EUWdFTmIzY3Ytbl9OT3hkSjNReGh2MWl4a01rT3d5U0dzVXktbnppa0xvZGNKMVk5cUtkNmZnQlJUdWpwT0dIT2cyaW1SOVdsVS04ZHlNS3FEVnAw?oc=5",
+      "date": "2026-12-17",
+      "source": "The Jerusalem Post",
+      "summary": "Can Gadi Eisenkot repair Israel's diplomatic ties with Europe, Arab world?    The Jerusalem Post"
     }
   ]
-}
+}\n
