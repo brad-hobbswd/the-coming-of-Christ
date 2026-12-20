@@ -1,5 +1,46 @@
 {
-  "updated_utc": "",
-  "notice": "The automated news feed will populate during the first scheduled workflow run or when manually triggered.",
-  "items": []
+  "updated_utc": "2026-12-20T21:00:00+00:00",
+  "notice": "Automatically aggregated headlines. Consult linked original sources; reporting is not a determination of prophetic fulfillment.",
+  "items": [
+    {
+      "category": "world",
+      "label": "World Developments",
+      "title": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government",
+      "link": "https://www.reuters.com/world/middle-east/israeli-parliament-vote-new-government-pushing-netanyahu-office-2026-12-10/",
+      "source": "Reuters",
+      "date": "2026-12-10",
+      "timestamp": 1796882640,
+      "summary": "Reuters reports on the formation of Israel's new government and the political transition. The report provides current political context; the development should not be treated as proof of a specific prophetic interpretation."
+    },
+    {
+      "category": "world",
+      "label": "World Developments",
+      "title": "A baby dies of hypothermia in Gaza, and other Mideast news",
+      "link": "https://apnews.com/article/0efe534fcfd665b91bb13676cf8f85ee",
+      "source": "Associated Press",
+      "date": "2026-12-20",
+      "timestamp": 1797800400,
+      "summary": "The Associated Press summarizes humanitarian conditions and several regional developments. The article provides reporting context and should be read alongside additional reliable coverage."
+    },
+    {
+      "category": "world",
+      "label": "World Developments",
+      "title": "Morning Briefing: Dec. 20, 2026",
+      "link": "https://www.aa.com.tr/en/world/morning-briefing-dec-20-2026/4164911",
+      "source": "Anadolu Agency",
+      "date": "2026-12-20",
+      "timestamp": 1797800400,
+      "summary": "A dated overview of international developments, including diplomacy and regional security issues. The briefing is a news summary, not a theological assessment."
+    },
+    {
+      "category": "editorial",
+      "label": "Book Updates",
+      "title": "News & Updates page and daily research feed introduced",
+      "link": "https://brad-hobbs.github.io/the-coming-of-christ/",
+      "source": "The Coming of Christ",
+      "date": "2026-12-20",
+      "timestamp": 1797800400,
+      "summary": "A dedicated page now brings together dated world developments, biblical and historical research, and editorial updates. The news feed is scheduled to refresh daily; reporting is kept distinct from conclusions about prophetic fulfillment."
+    }
+  ]
 }
