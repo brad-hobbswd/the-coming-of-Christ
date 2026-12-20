@@ -1,0 +1,13 @@
+.search-intro{max-width:760px;margin:0 auto 25px;text-align:center;color:var(--muted)}
+.search-form{display:flex;gap:10px;max-width:760px;margin:0 auto 16px}
+.search-form input{flex:1;min-width:0;padding:14px 16px;border:1px solid var(--line);border-radius:4px;background:var(--white);color:var(--ink);font:1rem "Source Sans 3",sans-serif}
+.search-form button{padding:12px 22px;border:1px solid var(--gold);border-radius:4px;background:var(--navy);color:#fff;font:700 .95rem "Source Sans 3",sans-serif;cursor:pointer}
+.search-help,.search-status{max-width:760px;margin:0 auto 22px;color:var(--muted);font: .88rem "Source Sans 3",sans-serif}
+.search-results{max-width:820px;margin:0 auto}
+.search-group{margin:30px 0 38px}.search-group-head{margin:0 0 14px;padding:0 0 10px;border-bottom:2px solid var(--gold);color:var(--navy);font:600 1.65rem 'Crimson Pro',Georgia,serif}.search-group-count{color:var(--muted);font:600 .76rem 'Source Sans 3',sans-serif;letter-spacing:.08em;text-transform:uppercase}.search-result{padding:21px 24px;margin:0 0 14px;background:var(--white);border:1px solid var(--line);border-left:3px solid var(--gold)}
+.search-result h2{margin:0 0 7px;font:600 1.45rem "Crimson Pro",serif;color:var(--navy)}
+.search-result p{margin:0 0 9px}
+.search-result a{color:#80683e;font:700 .9rem "Source Sans 3",sans-serif;text-decoration:none}
+.search-result a:hover{text-decoration:underline}
+.search-tag{color:#80683e;font:700 .74rem "Source Sans 3",sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-bottom:5px}
+@media(max-width:560px){.search-form{flex-direction:column}.search-form button{min-height:46px}}
