@@ -1,5 +1,6 @@
 import json
 import re
+import subprocess
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -8,55 +9,71 @@ from email.utils import parsedate_to_datetime
 from html import unescape
 from pathlib import Path
 
-SITE = "https://brad-hobswd.github.io/the-coming-of-christ/"
-
-# First-party entries are limited to this book and its own website.
-PROJECT_UPDATES = [
-    {
-        "category": "project",
-        "label": "Website & Search",
-        "reference": "BOOK-20261220-002",
-        "title": "The complete book search index is available",
-        "link": SITE + "search.html",
-        "date": "2026-12-20",
-        "summary": "The search index was successfully rebuilt and deployed with 35 book and website pages indexed. Readers can search the project’s chapters, appendices, reading guide, and supporting pages."
-    },
-    {
-        "category": "project",
-        "label": "Website Design",
-        "reference": "BOOK-20261220-003",
-        "title": "News & Updates redesigned with two distinct sections",
-        "link": SITE + "news.html",
-        "date": "2026-12-20",
-        "summary": "The page now places updates to this website first, followed by separate cards for related biblical and historical research and relevant world developments. Updates from other personal websites are excluded."
-    },
-    {
-        "category": "project",
-        "label": "Book & Publication",
-        "reference": "BOOK-20261220-001",
-        "title": "A dedicated project update record introduced",
-        "link": SITE,
-        "date": "2026-12-20",
-        "summary": "A dated record tracks developments connected to The Coming of Christ. Project updates remain separate from outside reporting so readers can distinguish work on the book from current news."
-    }
-]
-
+SITE = "https://brad-hobswd.github.io/the-coming-of-Christ/"
 FEEDS = [
     {
         "category": "research",
         "label": "Biblical & Historical Research",
-        "query": '(biblical archaeology OR ancient biblical manuscripts OR biblical history research OR Dead Sea Scrolls discovery)',
+        "query": "(biblical archaeology OR ancient biblical manuscripts OR biblical history research OR Dead Sea Scrolls discovery)",
     },
     {
         "category": "world",
         "label": "World Developments",
-        "query": '(Israel OR Jerusalem OR Middle East) (diplomacy OR regional developments OR international relations)',
+        "query": "(Israel OR Jerusalem OR Middle East) (diplomacy OR regional developments OR international relations)",
     },
 ]
 
 def clean_text(value):
     value = unescape(re.sub(r"<[^>]+>", " ", value or ""))
-    return re.sub(r"\s+", " ", value).strip()
+    return re.sub(r"\\s+", " ", value).strip()
+
+def project_updates():
+    """Build first-party update cards from recent commits to this repository."""
+    log = subprocess.run(
+        ["git", "log", "-n", "40", "--format=%H%x1f%cs%x1f%s"],
+        check=True, capture_output=True, text=True
+    ).stdout
+    updates = []
+    seen = set()
+    for line in log.splitlines():
+        parts = line.split("\\x1f", 2)
+        if len(parts) != 3:
+            continue
+        sha, date, subject = parts
+        if sha in seen:
+            continue
+        files = subprocess.run(
+            ["git", "diff-tree", "--no-commit-id", "--name-only", "-r", sha],
+            check=True, capture_output=True, text=True
+        ).stdout.splitlines()
+        relevant = [
+            p for p in files
+            if p not in {"news.json", "search-index.json"}
+            and not p.startswith(".github/")
+            and p.lower().endswith((".html", ".css", ".js", ".png", ".jpg", ".jpeg", ".webp", ".svg"))
+        ]
+        if not relevant:
+            continue
+        seen.add(sha)
+        page = next((p for p in relevant if p.endswith(".html")), None)
+        if page:
+            link = SITE + page
+        else:
+            link = SITE
+        names = ", ".join(Path(p).name for p in relevant[:4])
+        extra = f" and {len(relevant) - 4} more file(s)" if len(relevant) > 4 else ""
+        updates.append({
+            "category": "project",
+            "label": "Website Update",
+            "reference": "COMMIT-" + sha[:8],
+            "title": subject[:140],
+            "link": link,
+            "date": date,
+            "summary": f"An update was committed to The Coming of Christ website. Files changed: {names}{extra}.",
+        })
+        if len(updates) >= 12:
+            break
+    return updates
 
 def fetch_feed(config):
     params = urllib.parse.urlencode({
@@ -115,7 +132,6 @@ def main():
             print(f"Could not refresh {config['category']} feed: {exc}")
             feed_status.append(f"{config['category']}: unavailable")
 
-    # Avoid duplicate headlines across the research and world sections.
     seen = set()
     unique_related = []
     for item in related:
@@ -124,21 +140,22 @@ def main():
             seen.add(key)
             unique_related.append(item)
 
+    updates = project_updates()
     payload = {
         "updated_utc": datetime.now(timezone.utc).isoformat(),
         "notice": (
-            "Website updates concern only The Coming of Christ. Related news is "
-            "external reporting on biblical and historical research and relevant "
-            "world developments. Headlines are not presented as proof of prophetic fulfillment."
+            "Website updates are generated from commits to The Coming of Christ only. "
+            "Related news is external reporting on biblical and historical research and "
+            "relevant world developments. Headlines are not presented as proof of prophetic fulfillment."
         ),
         "feed_status": feed_status,
-        "items": PROJECT_UPDATES + unique_related
+        "items": updates + unique_related,
     }
     Path("news.json").write_text(
-        json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
+        json.dumps(payload, ensure_ascii=False, indent=2) + "\\n",
         encoding="utf-8"
     )
-    print(f"Wrote {len(PROJECT_UPDATES)} website updates and {len(unique_related)} related news items.")
+    print(f"Wrote {len(updates)} automatic website updates and {len(unique_related)} related news items.")
 
 if __name__ == "__main__":
     main()
