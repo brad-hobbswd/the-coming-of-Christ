@@ -24,7 +24,7 @@ This book approaches the question through careful examination of the Old and New
 
 Rather than beginning with an assumed prophetic system, the study seeks to distinguish what Scripture expressly declares from conclusions developed through theological interpretation.
 
-The King James Version serves as the principal English translation, with the Amplified Bible, Classic Edition, used as a supporting resource where helpful.
+Biblical quotations are presented with attention to their literary and historical context.
 
 ## Purpose and Approach
 
@@ -283,6 +283,6 @@ Biblical translations and third-party historical publications remain subject to 
 
 > "He which testifieth these things saith, Surely I come quickly. Amen. Even so, come, Lord Jesus."
 >
-> Revelation 22:20, KJV
+> Revelation 22:20
 
 **The promise stands. The King is coming.**
