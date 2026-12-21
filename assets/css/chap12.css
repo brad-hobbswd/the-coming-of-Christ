@@ -7,3 +7,62 @@
 .paper li{padding:.18rem 0 .18rem .2rem}.paper li::marker{color:#9a7b43}.paper p:last-child{margin-bottom:0}
 @media(max-width:680px){.paper{padding:1.35rem 1.1rem}.paper>h2:first-child{padding:1.05rem .8rem;font-size:clamp(1.35rem,6vw,1.8rem)}.paper>h2:first-child+p{font-size:1.05rem;line-height:1.5}.paper p{font-size:1rem;line-height:1.78}.paper ul{padding:1rem 1rem 1rem 2rem;line-height:1.7}}
 @media print{.paper{background:#fff;color:#222}.paper>h2:first-child{color:#111;background:#fff;border:1px solid #9b855d;outline:0}.paper p,.paper ul{color:#222;font-size:11pt;line-height:1.6}}
+/* KINGDOM PROCLAIMED — chapter twelve visual treatment */
+.paper > p.section-label{
+  max-width: none;
+  margin: 2.55rem 0 1.05rem;
+  padding: .78rem 1rem .76rem 1.2rem;
+  color: #26384b;
+  background: linear-gradient(90deg, #eee5d3 0%, rgba(238,229,211,.22) 100%);
+  border-left: 3px solid #b69a61;
+  border-top: 1px solid rgba(182,154,97,.42);
+  font: 700 .82rem/1.45 "Source Sans 3", Arial, sans-serif;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  text-indent: 0;
+  text-align: left;
+}
+.paper > p.section-label::before{
+  content: "✦";
+  display: inline-block;
+  margin-right: .65rem;
+  color: #a98a50;
+  font-size: .82rem;
+}
+.paper > p.section-label + p{margin-top:.2rem}
+.paper > p.scripture-quote{
+  max-width: 66ch;
+  margin: 1.55rem auto 1.8rem;
+  padding: 1.2rem 1.55rem;
+  color: #35465a;
+  background: linear-gradient(135deg,#f2ecdf 0%,#faf6ed 100%);
+  border-left: 3px solid #b69a61;
+  border-right: 1px solid #dfd2b9;
+  box-shadow: 0 7px 20px rgba(48,38,20,.045);
+  font: italic 1.14rem/1.78 "Crimson Pro", Georgia, serif;
+  text-align: center;
+  text-indent: 0;
+}
+.paper > p.scripture-quote::before{
+  content: "SCRIPTURE";
+  display: block;
+  margin: 0 0 .55rem;
+  color: #927443;
+  font: 700 .65rem/1.4 "Source Sans 3", Arial, sans-serif;
+  letter-spacing: .2em;
+}
+.paper > p.chapter-closing{
+  margin-top: 2rem;
+  padding-top: 1.35rem;
+  border-top: 1px solid #d8c9ac;
+  color: #67583d;
+  font-style: italic;
+}
+@media(max-width:680px){
+  .paper > p.section-label{margin:2rem 0 .85rem;padding:.68rem .75rem;font-size:.76rem;letter-spacing:.1em}
+  .paper > p.scripture-quote{margin:1.2rem 0 1.45rem;padding:1rem 1.05rem;font-size:1.08rem;text-align:left}
+}
+@media print{
+  .paper > p.section-label{background:#f2ecdf;color:#222}
+  .paper > p.scripture-quote{background:#fff;box-shadow:none;color:#222}
+}
