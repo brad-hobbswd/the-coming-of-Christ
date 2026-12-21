@@ -1,11 +1,29 @@
 {
-  "updated_utc": "2026-12-21T00:49:02.784483+00:00",
+  "updated_utc": "2026-12-21T00:53:11.433383+00:00",
   "notice": "Website updates are generated from commits to The Coming of Christ only. Related news is external reporting on biblical and historical research and relevant world developments. Headlines are not presented as proof of prophetic fulfillment.",
   "feed_status": [
     "research: 8",
     "world: 8"
   ],
   "items": [
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-b1994fc3",
+      "title": "Add formal publication colophon styling",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: publication.css."
+    },
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-8e5360b9",
+      "title": "Redesign publication information page",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/publication.html",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: publication.html."
+    },
     {
       "category": "project",
       "label": "Website Update",
@@ -95,24 +113,6 @@
       "link": "https://brad-hobswd.github.io/the-coming-of-Christ/apexE.html",
       "date": "2026-12-20",
       "summary": "An update was committed to The Coming of Christ website. Files changed: apexE.html."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-b77a2d32",
-      "title": "Enable clickable Scripture references",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/apexD.html",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: apexD.html."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-e236994f",
-      "title": "Enable clickable Scripture references",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/apexC.html",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: apexC.html."
     },
     {
       "category": "research",
@@ -234,29 +234,29 @@
     {
       "category": "world",
       "label": "World Developments",
+      "title": "US sees opening for peace between Israel, Lebanon and Syria ahead of Trump-Eisenkot summit - Ynetnews",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8td1NnM3FvUFJmd3NfbW9uT1pqUDlQOF9rQUFOcnk4SjRNcjEwM2dhYVpDTWhCS1RQYmRadkpvQnBMTmgzNExubU04SXBlNEJFUTJaQ2FFVQ?oc=5",
+      "date": "2026-12-20",
+      "source": "Ynetnews",
+      "summary": "US sees opening for peace between Israel, Lebanon and Syria ahead of Trump-Eisenkot summit Ynetnews"
+    },
+    {
+      "category": "world",
+      "label": "World Developments",
+      "title": "White House eyes Israel-Saudi deal with Eisenkot in power - MS NOW",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkMGIwdUtyTG9JOXdlV3JtLUxhQnBwSlc4UWZjTzBvOVVQUlVidU1DTjVyYS1yU3VRRGtlcEtsd0NTMGdGSGdfWVZURFhIWThMcXppZ1NJWEhIN0s4Q19TXzlpT1V2N0tqQ3BsZi10ZldFOXhm?oc=5",
+      "date": "2026-12-18",
+      "source": "MS NOW",
+      "summary": "White House eyes Israel-Saudi deal with Eisenkot in power MS NOW"
+    },
+    {
+      "category": "world",
+      "label": "World Developments",
       "title": "Diplomacy under fire: Gideon Sa'ar on Iran, Europe, and the battles Israel cannot afford to lose - The Jerusalem Post",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83Z3RDaUNRUGVQeEd4cV9sWjVMdW1wTGQ1TlNINUVBRElmWEJkay0tb292R09FWTlSc0U1QktDMUQzQ2VIZ1NybDdkSzlKNWhvTzVkXzdWRE9IT2Zz?oc=5",
       "date": "2026-12-18",
       "source": "The Jerusalem Post",
       "summary": "Diplomacy under fire: Gideon Sa'ar on Iran, Europe, and the battles Israel cannot afford to lose The Jerusalem Post"
-    },
-    {
-      "category": "world",
-      "label": "World Developments",
-      "title": "FM Yair Lapid must not turn Israel's diplomatic reset into an apology tour - opinion - The Jerusalem Post",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lQzBaRXczY2pYMElTVDFMSG5MLUhkcTlFVHF2ZWxMMlhtVHA2cjZFZDVscmJqVzJ4RFJ3My1WSWdORVo3cmlLeUdzQy1NMHFieUF6T1hsWQ?oc=5",
-      "date": "2026-12-19",
-      "source": "The Jerusalem Post",
-      "summary": "FM Yair Lapid must not turn Israel's diplomatic reset into an apology tour - opinion The Jerusalem Post"
-    },
-    {
-      "category": "world",
-      "label": "World Developments",
-      "title": "Israel's diplomatic renaissance: What the world expects from Eisenkot's government - opinion - The Jerusalem Post",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIU05Kd3VxQUdHMWJGOWRCREVTcjFOa1RSWW8tcV8tS2dsTkhCV2xTLV9ZemppQm03X3hBbXppeEtJS3I1M0ZmNWt4b1lxRnh5MTZiQlRKNA?oc=5",
-      "date": "2026-12-18",
-      "source": "The Jerusalem Post",
-      "summary": "Israel's diplomatic renaissance: What the world expects from Eisenkot's government - opinion The Jerusalem Post"
     }
   ]
 }
