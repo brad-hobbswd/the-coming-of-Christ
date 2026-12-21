@@ -1,11 +1,29 @@
 {
-  "updated_utc": "2026-12-21T02:21:58.092816+00:00",
+  "updated_utc": "2026-12-21T02:22:10.957845+00:00",
   "notice": "Website updates are generated from commits to The Coming of Christ only. Related news is external reporting on biblical and historical research and relevant world developments. Headlines are not presented as proof of prophetic fulfillment.",
   "feed_status": [
     "research: 8",
     "world: 8"
   ],
   "items": [
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-5e5c6116",
+      "title": "Editorial continuity and final conclusion refinement",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/conclude.html",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: conclude.html."
+    },
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-8963a20f",
+      "title": "Editorial continuity and sentence-flow refinement",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/chap18.html",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: chap18.html."
+    },
     {
       "category": "project",
       "label": "Website Update",
@@ -97,24 +115,6 @@
       "summary": "An update was committed to The Coming of Christ website. Files changed: chap3.html."
     },
     {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-3c128005",
-      "title": "Editorial continuity and sentence-flow refinement",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/chap2.html",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: chap2.html."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-7be9e667",
-      "title": "Editorial continuity and sentence-flow refinement",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/chap1.html",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: chap1.html."
-    },
-    {
       "category": "research",
       "label": "Biblical & Historical Research",
       "title": "Does Archaeology Prove the Bible Is True? What Dinesh D’Souza Discovered. - Harvest.org",
@@ -198,6 +198,15 @@
     {
       "category": "world",
       "label": "World Developments",
+      "title": "French foreign minister confronts diplomatic differences on fence-mending visit to Israel - France 24",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLVFCVnA5T1dDOW9FMzhlbHJCVFI3aVFONTQ0cXh5TnBvXzc5T2l0Y1NvTnhnSTlrdzMxV09wM0FZN1E1YTlhNERfXzgyZTBBTWJkYVhBTWx6UENDazBtc0Eyd0h6alZ1UERhdnNDVWstWmtKTi15eUZlWTQ2ZVNFRFBIRHQxT3BhaXN2YmNZN1BwaGg5R3hvMUFjTEhseUQyVUQ4N2pTYkpycmdHM0t4ZkZTR2h4UkZOZzkzSmxlamg?oc=5",
+      "date": "2026-12-20",
+      "source": "France 24",
+      "summary": "French foreign minister confronts diplomatic differences on fence-mending visit to Israel France 24"
+    },
+    {
+      "category": "world",
+      "label": "World Developments",
       "title": "Gadi Eisenkot must seize the moment for Israel and win back the West - The Jerusalem Post",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6WkNTcDhvTGU3Z240Uk5oM2FnSzBZV2l4LTJERGpKakpscTBUNU5EXzl5ajFhMVF0RFhwbEdvLXZENEN3dTNuaXFhSXVHajhiX0dTaXJ1Zw?oc=5",
       "date": "2026-12-18",
@@ -207,29 +216,11 @@
     {
       "category": "world",
       "label": "World Developments",
-      "title": "US sees opening for peace between Israel, Lebanon and Syria ahead of Trump-Eisenkot summit - Ynetnews",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8td1NnM3FvUFJmd3NfbW9uT1pqUDlQOF9rQUFOcnk4SjRNcjEwM2dhYVpDTWhCS1RQYmRadkpvQnBMTmgzNExubU04SXBlNEJFUTJaQ2FFVQ?oc=5",
-      "date": "2026-12-20",
-      "source": "Ynetnews",
-      "summary": "US sees opening for peace between Israel, Lebanon and Syria ahead of Trump-Eisenkot summit Ynetnews"
-    },
-    {
-      "category": "world",
-      "label": "World Developments",
       "title": "A diplomatic breeze is blowing through Israel, but there's no change in the weather - Yahoo",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR3JLRTNlRmJDM2h1WVJudEJsdHBJVTA0bHZfUUNrVVhMXzU4elN4aHJ2dG1tYlhDdVBzekIyVF9ZVFJyeGV5Tk05RzNaQ3NOeWhLa0tXd20wa1BEV2ctd2FUcVRaZXRZS2M0WERHVFA3MWJhbDhQdVZmbV9sYm02ekp2VUxuczZIOVRaVjRiUG81OEt0dzhTa0xvUDl2ME0t?oc=5",
       "date": "2026-12-18",
       "source": "Yahoo",
       "summary": "A diplomatic breeze is blowing through Israel, but there's no change in the weather Yahoo"
-    },
-    {
-      "category": "world",
-      "label": "World Developments",
-      "title": "White House eyes Israel-Saudi deal with Eisenkot in power - MS NOW",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkMGIwdUtyTG9JOXdlV3JtLUxhQnBwSlc4UWZjTzBvOVVQUlVidU1DTjVyYS1yU3VRRGtlcEtsd0NTMGdGSGdfWVZURFhIWThMcXppZ1NJWEhIN0s4Q19TXzlpT1V2N0tqQ3BsZi10ZldFOXhm?oc=5",
-      "date": "2026-12-18",
-      "source": "MS NOW",
-      "summary": "White House eyes Israel-Saudi deal with Eisenkot in power MS NOW"
     },
     {
       "category": "world",
@@ -252,11 +243,20 @@
     {
       "category": "world",
       "label": "World Developments",
-      "title": "UK to push Gadi Eisenkot gov't to reopen British consulate in east Jerusalem - The Jerusalem Post",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GdnZ5cGtXQzNWWUxCdXBraXRzdTNQMlZMdUp5WmpLSFdKcUFyVkl6YTFiemN6UlE1ZzF5YXdHdmg5T19mb3FQUDRrNG0wQXZRRU9tWTNkUGpjLXlQUDBETlppTHhyZ2hjNmV0b0l1eDJDUV9LU1lNSkJaSQ?oc=5",
-      "date": "2026-12-19",
+      "title": "Shiri Fein Grossman explains progress of Israel-Morocco ties - The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fUHRnVzV5Z1J6X3F3YWVIWTQydmZiYkRNLWhtSUg2dUhvYV9hVnVaQkVJc1Q0dkRwazNRbGpqX09jNkFXZVhDcDFrczZfSG5CMk9RMWhqNnJvLU1M?oc=5",
+      "date": "2026-12-17",
       "source": "The Jerusalem Post",
-      "summary": "UK to push Gadi Eisenkot gov't to reopen British consulate in east Jerusalem The Jerusalem Post"
+      "summary": "Shiri Fein Grossman explains progress of Israel-Morocco ties The Jerusalem Post"
+    },
+    {
+      "category": "world",
+      "label": "World Developments",
+      "title": "Israel's diplomatic renaissance: What the world expects from Eisenkot's government - opinion - The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIU05Kd3VxQUdHMWJGOWRCREVTcjFOa1RSWW8tcV8tS2dsTkhCV2xTLV9ZemppQm03X3hBbXppeEtJS3I1M0ZmNWt4b1lxRnh5MTZiQlRKNA?oc=5",
+      "date": "2026-12-18",
+      "source": "The Jerusalem Post",
+      "summary": "Israel's diplomatic renaissance: What the world expects from Eisenkot's government - opinion The Jerusalem Post"
     }
   ]
 }
