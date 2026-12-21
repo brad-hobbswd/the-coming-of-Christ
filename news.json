@@ -1,11 +1,29 @@
 {
-  "updated_utc": "2026-12-21T02:02:47.201827+00:00",
+  "updated_utc": "2026-12-21T02:05:42.724913+00:00",
   "notice": "Website updates are generated from commits to The Coming of Christ only. Related news is external reporting on biblical and historical research and relevant world developments. Headlines are not presented as proof of prophetic fulfillment.",
   "feed_status": [
     "research: 8",
     "world: 8"
   ],
   "items": [
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-0e58992c",
+      "title": "Style chapter twelve section headings and Scripture quotations",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: chap12.js."
+    },
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-131fa118",
+      "title": "Enhance chapter twelve with kingdom proclamation styling",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: chap12.css."
+    },
     {
       "category": "project",
       "label": "Website Update",
@@ -97,24 +115,6 @@
       "summary": "An update was committed to The Coming of Christ website. Files changed: chap3.css."
     },
     {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-b0df8e20",
-      "title": "Remove author signature from Chapter Two ending",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/chap2.html",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: chap2.html."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-3562d26e",
-      "title": "Style Chapter Two reading layout",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: chap2.css."
-    },
-    {
       "category": "research",
       "label": "Biblical & Historical Research",
       "title": "Does Archaeology Prove the Bible Is True? What Dinesh D’Souza Discovered. - Harvest.org",
@@ -198,6 +198,15 @@
     {
       "category": "world",
       "label": "World Developments",
+      "title": "French foreign minister confronts diplomatic differences on fence-mending visit to Israel - France 24",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLVFCVnA5T1dDOW9FMzhlbHJCVFI3aVFONTQ0cXh5TnBvXzc5T2l0Y1NvTnhnSTlrdzMxV09wM0FZN1E1YTlhNERfXzgyZTBBTWJkYVhBTWx6UENDazBtc0Eyd0h6alZ1UERhdnNDVWstWmtKTi15eUZlWTQ2ZVNFRFBIRHQxT3BhaXN2YmNZN1BwaGg5R3hvMUFjTEhseUQyVUQ4N2pTYkpycmdHM0t4ZkZTR2h4UkZOZzkzSmxlamg?oc=5",
+      "date": "2026-12-20",
+      "source": "France 24",
+      "summary": "French foreign minister confronts diplomatic differences on fence-mending visit to Israel France 24"
+    },
+    {
+      "category": "world",
+      "label": "World Developments",
       "title": "Gadi Eisenkot must seize the moment for Israel and win back the West - The Jerusalem Post",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6WkNTcDhvTGU3Z240Uk5oM2FnSzBZV2l4LTJERGpKakpscTBUNU5EXzl5ajFhMVF0RFhwbEdvLXZENEN3dTNuaXFhSXVHajhiX0dTaXJ1Zw?oc=5",
       "date": "2026-12-18",
@@ -225,11 +234,11 @@
     {
       "category": "world",
       "label": "World Developments",
-      "title": "White House eyes Israel-Saudi deal with Eisenkot in power - MS NOW",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkMGIwdUtyTG9JOXdlV3JtLUxhQnBwSlc4UWZjTzBvOVVQUlVidU1DTjVyYS1yU3VRRGtlcEtsd0NTMGdGSGdfWVZURFhIWThMcXppZ1NJWEhIN0s4Q19TXzlpT1V2N0tqQ3BsZi10ZldFOXhm?oc=5",
+      "title": "Diplomacy under fire: Gideon Sa'ar on Iran, Europe, and the battles Israel cannot afford to lose - The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83Z3RDaUNRUGVQeEd4cV9sWjVMdW1wTGQ1TlNINUVBRElmWEJkay0tb292R09FWTlSc0U1QktDMUQzQ2VIZ1NybDdkSzlKNWhvTzVkXzdWRE9IT2Zz?oc=5",
       "date": "2026-12-18",
-      "source": "MS NOW",
-      "summary": "White House eyes Israel-Saudi deal with Eisenkot in power MS NOW"
+      "source": "The Jerusalem Post",
+      "summary": "Diplomacy under fire: Gideon Sa'ar on Iran, Europe, and the battles Israel cannot afford to lose The Jerusalem Post"
     },
     {
       "category": "world",
@@ -239,15 +248,6 @@
       "date": "2026-12-19",
       "source": "The Jerusalem Post",
       "summary": "FM Yair Lapid must not turn Israel's diplomatic reset into an apology tour - opinion The Jerusalem Post"
-    },
-    {
-      "category": "world",
-      "label": "World Developments",
-      "title": "Diplomacy under fire: Gideon Sa'ar on Iran, Europe, and the battles Israel cannot afford to lose - The Jerusalem Post",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83Z3RDaUNRUGVQeEd4cV9sWjVMdW1wTGQ1TlNINUVBRElmWEJkay0tb292R09FWTlSc0U1QktDMUQzQ2VIZ1NybDdkSzlKNWhvTzVkXzdWRE9IT2Zz?oc=5",
-      "date": "2026-12-18",
-      "source": "The Jerusalem Post",
-      "summary": "Diplomacy under fire: Gideon Sa'ar on Iran, Europe, and the battles Israel cannot afford to lose The Jerusalem Post"
     },
     {
       "category": "world",
