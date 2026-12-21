@@ -1,11 +1,29 @@
 {
-  "updated_utc": "2026-12-21T02:08:34.841269+00:00",
+  "updated_utc": "2026-12-21T02:08:57.998694+00:00",
   "notice": "Website updates are generated from commits to The Coming of Christ only. Related news is external reporting on biblical and historical research and relevant world developments. Headlines are not presented as proof of prophetic fulfillment.",
   "feed_status": [
     "research: 8",
     "world: 8"
   ],
   "items": [
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-288c5f8e",
+      "title": "Add conclusion section and final prayer styling",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: conclude.js."
+    },
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-fd9e4a1c",
+      "title": "Style final conclusion with formal closing book design",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: conclude.css."
+    },
     {
       "category": "project",
       "label": "Website Update",
@@ -95,24 +113,6 @@
       "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
       "date": "2026-12-20",
       "summary": "An update was committed to The Coming of Christ website. Files changed: chap14.css."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-87d69a9f",
-      "title": "Add chapter thirteen section and Scripture styling",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: chap13.js."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-7b93af6a",
-      "title": "Style chapter thirteen with bride and marriage supper theme",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: chap13.css."
     },
     {
       "category": "research",
