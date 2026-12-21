@@ -1,11 +1,47 @@
 {
-  "updated_utc": "2026-12-21T02:27:17.648469+00:00",
+  "updated_utc": "2026-12-21T02:27:36.099156+00:00",
   "notice": "Website updates are generated from commits to The Coming of Christ only. Related news is external reporting on biblical and historical research and relevant world developments. Headlines are not presented as proof of prophetic fulfillment.",
   "feed_status": [
     "research: 8",
     "world: 8"
   ],
   "items": [
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-8689c31c",
+      "title": "Apply shared Coming of Christ footer",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/conclude.html",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: conclude.html."
+    },
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-b9b5638f",
+      "title": "Apply shared Coming of Christ footer",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/chap9.html",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: chap9.html."
+    },
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-623edf5b",
+      "title": "Apply shared Coming of Christ footer",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/chap8.html",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: chap8.html."
+    },
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-de8984f0",
+      "title": "Apply shared Coming of Christ footer",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/chap7.html",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: chap7.html."
+    },
     {
       "category": "project",
       "label": "Website Update",
@@ -77,42 +113,6 @@
       "link": "https://brad-hobswd.github.io/the-coming-of-Christ/chap16.html",
       "date": "2026-12-20",
       "summary": "An update was committed to The Coming of Christ website. Files changed: chap16.html."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-575ff912",
-      "title": "Apply shared Coming of Christ footer",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/chap15.html",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: chap15.html."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-c2688e27",
-      "title": "Apply shared Coming of Christ footer",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/chap14.html",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: chap14.html."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-78410750",
-      "title": "Apply shared Coming of Christ footer",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/chap13.html",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: chap13.html."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-aa7b3445",
-      "title": "Apply shared Coming of Christ footer",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/chap12.html",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: chap12.html."
     },
     {
       "category": "research",
