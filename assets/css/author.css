@@ -1,1 +1,13 @@
-/* Page-specific styles for author. Add overrides here without affecting other pages. */
+/* Author page: refined editorial profile, consistent with the book's parchment and navy identity. */
+.author-paper{position:relative;overflow:hidden}
+.author-profile{display:flex;align-items:center;gap:1.5rem;max-width:70ch;margin:0 auto 2.4rem;padding:1.6rem 1.8rem;background:linear-gradient(125deg,#f4eddf 0%,#fbf8f0 68%,#eee4d2 100%);border:1px solid #d9c9a8;border-top:3px solid var(--gold);box-shadow:0 8px 24px rgba(45,35,20,.06)}
+.author-monogram{display:grid;place-items:center;flex:0 0 82px;width:82px;height:82px;border:1px solid #b89b64;border-radius:50%;color:#f8f2e7;background:var(--navy);font:600 1.55rem/1 "Crimson Pro",Georgia,serif;letter-spacing:.08em;box-shadow:inset 0 0 0 5px rgba(255,255,255,.08)}
+.author-kicker{margin:0 0 .35rem!important;color:#8a6c38!important;font:700 .72rem/1.3 "Source Sans 3",sans-serif!important;letter-spacing:.18em;text-transform:uppercase;text-indent:0!important}
+.author-profile h2{margin:0!important;padding:0!important;border:0!important;color:var(--navy);font:600 clamp(2rem,4vw,2.8rem)/1.05 "Crimson Pro",Georgia,serif;text-align:left}
+.author-profile .author-role{margin:.45rem 0 0!important;color:#6d6251;font:500 .88rem/1.5 "Source Sans 3",sans-serif!important;text-indent:0!important;text-align:left}
+.author-biography{max-width:68ch;margin:0 auto}
+.author-biography p{margin:0 auto 1.25rem;max-width:none;text-align:left;text-indent:1.15em;line-height:1.85}
+.author-biography p:first-child{font-size:1.13rem;color:#403a30}
+.author-scripture{max-width:62ch;margin:2.2rem auto .2rem!important;padding:1.35rem 1.6rem!important;border-left:3px solid var(--gold);background:#f3eddf;color:#4c412f;font:italic 1.3rem/1.65 "Crimson Pro",Georgia,serif;text-align:center!important;text-indent:0!important}
+.author-scripture cite{display:block;margin-top:.8rem;color:#8a6c38;font:700 .72rem/1.4 "Source Sans 3",sans-serif;letter-spacing:.15em;text-align:center}
+@media(max-width:600px){.author-profile{gap:1rem;padding:1.2rem 1rem}.author-monogram{flex-basis:64px;width:64px;height:64px;font-size:1.25rem}.author-profile .author-role{font-size:.78rem!important}.author-biography p{line-height:1.75}.author-scripture{padding:1.1rem!important}}
