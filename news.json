@@ -1,11 +1,29 @@
 {
-  "updated_utc": "2026-12-21T02:06:12.154050+00:00",
+  "updated_utc": "2026-12-21T02:06:26.203591+00:00",
   "notice": "Website updates are generated from commits to The Coming of Christ only. Related news is external reporting on biblical and historical research and relevant world developments. Headlines are not presented as proof of prophetic fulfillment.",
   "feed_status": [
     "research: 8",
     "world: 8"
   ],
   "items": [
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-77d7f7de",
+      "title": "Add chapter fourteen section and Scripture styling",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: chap14.js."
+    },
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-3a0fbdd9",
+      "title": "Style chapter fourteen with royal appearing theme",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: chap14.css."
+    },
     {
       "category": "project",
       "label": "Website Update",
@@ -95,24 +113,6 @@
       "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
       "date": "2026-12-20",
       "summary": "An update was committed to The Coming of Christ website. Files changed: chap7.css."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-7e658e6e",
-      "title": "Style Chapter Six reading layout",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: chap6.css."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-6d2f4543",
-      "title": "Style Chapter Five reading layout",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: chap5.css."
     },
     {
       "category": "research",
@@ -234,11 +234,11 @@
     {
       "category": "world",
       "label": "World Developments",
-      "title": "FM Yair Lapid must not turn Israel's diplomatic reset into an apology tour - opinion - The Jerusalem Post",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lQzBaRXczY2pYMElTVDFMSG5MLUhkcTlFVHF2ZWxMMlhtVHA2cjZFZDVscmJqVzJ4RFJ3My1WSWdORVo3cmlLeUdzQy1NMHFieUF6T1hsWQ?oc=5",
-      "date": "2026-12-19",
+      "title": "Shiri Fein Grossman explains progress of Israel-Morocco ties - The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fUHRnVzV5Z1J6X3F3YWVIWTQydmZiYkRNLWhtSUg2dUhvYV9hVnVaQkVJc1Q0dkRwazNRbGpqX09jNkFXZVhDcDFrczZfSG5CMk9RMWhqNnJvLU1M?oc=5",
+      "date": "2026-12-17",
       "source": "The Jerusalem Post",
-      "summary": "FM Yair Lapid must not turn Israel's diplomatic reset into an apology tour - opinion The Jerusalem Post"
+      "summary": "Shiri Fein Grossman explains progress of Israel-Morocco ties The Jerusalem Post"
     },
     {
       "category": "world",
