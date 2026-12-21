@@ -1,11 +1,47 @@
 {
-  "updated_utc": "2026-12-21T02:07:43.277760+00:00",
+  "updated_utc": "2026-12-21T02:08:20.133195+00:00",
   "notice": "Website updates are generated from commits to The Coming of Christ only. Related news is external reporting on biblical and historical research and relevant world developments. Headlines are not presented as proof of prophetic fulfillment.",
   "feed_status": [
     "research: 8",
     "world: 8"
   ],
   "items": [
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-db8d3f81",
+      "title": "Style chap18.js for The Coming of Christ",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: chap18.js."
+    },
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-4b5e8efc",
+      "title": "Style chap18.css for The Coming of Christ",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: chap18.css."
+    },
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-0b2c31ad",
+      "title": "Style chap17.js for The Coming of Christ",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: chap17.js."
+    },
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-563f495a",
+      "title": "Style chap17.css for The Coming of Christ",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: chap17.css."
+    },
     {
       "category": "project",
       "label": "Website Update",
@@ -77,42 +113,6 @@
       "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
       "date": "2026-12-20",
       "summary": "An update was committed to The Coming of Christ website. Files changed: chap13.css."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-0e58992c",
-      "title": "Style chapter twelve section headings and Scripture quotations",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: chap12.js."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-131fa118",
-      "title": "Enhance chapter twelve with kingdom proclamation styling",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: chap12.css."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-bfeee11b",
-      "title": "Style Chapter Twelve with consistent book design",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: chap12.css."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-60432d9d",
-      "title": "Style Chapter Eleven with consistent book design",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: chap11.css."
     },
     {
       "category": "research",
@@ -243,20 +243,20 @@
     {
       "category": "world",
       "label": "World Developments",
+      "title": "Shiri Fein Grossman explains progress of Israel-Morocco ties - The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fUHRnVzV5Z1J6X3F3YWVIWTQydmZiYkRNLWhtSUg2dUhvYV9hVnVaQkVJc1Q0dkRwazNRbGpqX09jNkFXZVhDcDFrczZfSG5CMk9RMWhqNnJvLU1M?oc=5",
+      "date": "2026-12-17",
+      "source": "The Jerusalem Post",
+      "summary": "Shiri Fein Grossman explains progress of Israel-Morocco ties The Jerusalem Post"
+    },
+    {
+      "category": "world",
+      "label": "World Developments",
       "title": "Israel's diplomatic renaissance: What the world expects from Eisenkot's government - opinion - The Jerusalem Post",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIU05Kd3VxQUdHMWJGOWRCREVTcjFOa1RSWW8tcV8tS2dsTkhCV2xTLV9ZemppQm03X3hBbXppeEtJS3I1M0ZmNWt4b1lxRnh5MTZiQlRKNA?oc=5",
       "date": "2026-12-18",
       "source": "The Jerusalem Post",
       "summary": "Israel's diplomatic renaissance: What the world expects from Eisenkot's government - opinion The Jerusalem Post"
-    },
-    {
-      "category": "world",
-      "label": "World Developments",
-      "title": "UK aims to leverage Israeli desire for new envoy to reverse downgrade of East Jerusalem mission - The Times of Israel",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPT2IwdlVXbkt2dHI5Q1hCT3hYbjhDTVVxdjlXY2tQRjZmdDhKM2VSa0NEbWpNZ0VIMHpYb2VoM3psQkhCOVoxSGhTYU9iSnBtMndOckpxLUlldkg3VFJnY2RJZDYwMGZLeTQzaDl4VmdNY1lOU1p1WlQxNlpLLTBlLVNkSFRxdnlkU1p4dEttSUtwMzc1VnNweDl3TjVsempuNTJpTEtfbkljNFVqMzE3UnBTT2VTNHA4Qzl5OUxCMU1yYXEt0gHKAUFVX3lxTFB3aXJYRDFnSjFfNl9INnRFSllJMUdEVmlua2N4YXRuUlRCZFQ4eXFCSF9vQWtSN2Z2dXRCckZuVmpvazJBSllfTWQ1S1V1RXQzdDZyMDRGWWkzbEN0Rjh3S2Rrd0V0Uk15RHhWTnMxbzROWXdieG5PQ2ZfQWlNRm9JT2d6TlZDNzZRWU1LY1pnNTVOLUR3UDlpVk9ncHVxdVhfc3BoeldfelpSMTAxTjZGRDdQQW9hc2xsQmpRVHo3NVVydnYzcWpYdlE?oc=5",
-      "date": "2026-12-18",
-      "source": "The Times of Israel",
-      "summary": "UK aims to leverage Israeli desire for new envoy to reverse downgrade of East Jerusalem mission The Times of Israel"
     }
   ]
 }
