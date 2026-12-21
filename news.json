@@ -1,11 +1,20 @@
 {
-  "updated_utc": "2026-12-21T01:59:53.569558+00:00",
+  "updated_utc": "2026-12-21T02:00:31.552710+00:00",
   "notice": "Website updates are generated from commits to The Coming of Christ only. Related news is external reporting on biblical and historical research and relevant world developments. Headlines are not presented as proof of prophetic fulfillment.",
   "feed_status": [
     "research: 8",
     "world: 8"
   ],
   "items": [
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-60432d9d",
+      "title": "Style Chapter Eleven with consistent book design",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: chap11.css."
+    },
     {
       "category": "project",
       "label": "Website Update",
@@ -104,15 +113,6 @@
       "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
       "date": "2026-12-20",
       "summary": "An update was committed to The Coming of Christ website. Files changed: chap1.css."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-af400817",
-      "title": "Remove author name from end of Chapter One",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/chap1.html",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: chap1.html."
     },
     {
       "category": "research",
@@ -252,11 +252,11 @@
     {
       "category": "world",
       "label": "World Developments",
-      "title": "Shiri Fein Grossman explains progress of Israel-Morocco ties - The Jerusalem Post",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fUHRnVzV5Z1J6X3F3YWVIWTQydmZiYkRNLWhtSUg2dUhvYV9hVnVaQkVJc1Q0dkRwazNRbGpqX09jNkFXZVhDcDFrczZfSG5CMk9RMWhqNnJvLU1M?oc=5",
-      "date": "2026-12-17",
+      "title": "UK to push Gadi Eisenkot gov't to reopen British consulate in east Jerusalem - The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GdnZ5cGtXQzNWWUxCdXBraXRzdTNQMlZMdUp5WmpLSFdKcUFyVkl6YTFiemN6UlE1ZzF5YXdHdmg5T19mb3FQUDRrNG0wQXZRRU9tWTNkUGpjLXlQUDBETlppTHhyZ2hjNmV0b0l1eDJDUV9LU1lNSkJaSQ?oc=5",
+      "date": "2026-12-19",
       "source": "The Jerusalem Post",
-      "summary": "Shiri Fein Grossman explains progress of Israel-Morocco ties The Jerusalem Post"
+      "summary": "UK to push Gadi Eisenkot gov't to reopen British consulate in east Jerusalem The Jerusalem Post"
     }
   ]
 }
