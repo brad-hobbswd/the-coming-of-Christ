@@ -1,0 +1,11 @@
+document.addEventListener("DOMContentLoaded",()=>{const old=document.querySelector("footer,.site-footer");const footer=document.createElement("footer");footer.className="publication-footer";footer.setAttribute("aria-label","Publication footer");footer.innerHTML=`
+<div class="footer-grid">
+<section><h2 class="footer-brand">THE COMING OF CHRIST</h2><p class="footer-subtitle">A Biblical History of His Return, the Resurrection, and the Kingdom to Come</p><p class="footer-byline">A Book by Bradley Hobbs</p></section>
+<section><h3 class="footer-heading">Explore</h3><nav class="footer-links" aria-label="Explore"><a href="index.html">Home</a><a href="preface.html">Preface</a><a href="part1.html">Introduction</a><a href="reader.html">About the Book</a><a href="author.html">About the Author</a></nav></section>
+<section><h3 class="footer-heading">Continue Reading</h3><nav class="footer-links" aria-label="Continue reading"><a href="contents.html">Table of Contents</a><a href="conclude.html">Conclusion</a></nav></section>
+<section><h3 class="footer-heading">Legal &amp; Policies</h3><nav class="footer-links" aria-label="Legal and policies"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="publication.html">Copyright &amp; Permissions</a><a href="publication.html">Publication Information</a></nav></section>
+</div>
+<div class="footer-support"><div class="footer-support-copy"><strong>Support This Publication</strong><span>Your support helps make continued biblical study resources possible.</span></div><div class="footer-payments"><a class="footer-payment" href="https://cash.app/$brad1gabe" target="_blank" rel="noopener noreferrer">Support via Cash App</a><a class="footer-payment" href="https://www.paypal.com/paypalme/brad1god" target="_blank" rel="noopener noreferrer">Support via PayPal</a></div></div>
+<div class="footer-bottom"><span>© 2026 Bradley Hobbs. All rights reserved.</span><span>Designed by Brad Hobbs Web Design</span></div>`;
+if(old){old.replaceWith(footer)}else{document.body.appendChild(footer)}
+});
