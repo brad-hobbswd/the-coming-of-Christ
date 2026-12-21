@@ -1,11 +1,20 @@
 {
-  "updated_utc": "2026-12-21T00:56:36.179073+00:00",
+  "updated_utc": "2026-12-21T00:57:50.731081+00:00",
   "notice": "Website updates are generated from commits to The Coming of Christ only. Related news is external reporting on biblical and historical research and relevant world developments. Headlines are not presented as proof of prophetic fulfillment.",
   "feed_status": [
     "research: 8",
     "world: 8"
   ],
   "items": [
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-af400817",
+      "title": "Remove author name from end of Chapter One",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/chap1.html",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: chap1.html."
+    },
     {
       "category": "project",
       "label": "Website Update",
@@ -104,15 +113,6 @@
       "link": "https://brad-hobswd.github.io/the-coming-of-Christ/index.html",
       "date": "2026-12-20",
       "summary": "An update was committed to The Coming of Christ website. Files changed: index.html."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-4bfc41e7",
-      "title": "Limit clickable Scripture styling to the references section",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: scripture-popups.js."
     },
     {
       "category": "research",
