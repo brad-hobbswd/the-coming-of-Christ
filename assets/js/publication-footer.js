@@ -1,4 +1,4 @@
-document.addEventListener("DOMContentLoaded",()=>{const old=document.querySelector("footer,.site-footer");const footer=document.createElement("footer");footer.className="publication-footer";footer.setAttribute("aria-label","Publication footer");footer.innerHTML=`
+document.addEventListener("DOMContentLoaded",()=>{const old=document.querySelector(".site-footer");const footer=document.createElement("footer");footer.className="publication-footer";footer.setAttribute("aria-label","Publication footer");footer.innerHTML=`
 <div class="footer-grid">
 <section><h2 class="footer-brand">THE COMING OF CHRIST</h2><p class="footer-subtitle">A Biblical History of His Return, the Resurrection, and the Kingdom to Come</p><p class="footer-byline">A Book by Bradley Hobbs</p></section>
 <section><h3 class="footer-heading">Explore</h3><nav class="footer-links" aria-label="Explore"><a href="index.html">Home</a><a href="preface.html">Preface</a><a href="part1.html">Introduction</a><a href="reader.html">About the Book</a><a href="author.html">About the Author</a></nav></section>
