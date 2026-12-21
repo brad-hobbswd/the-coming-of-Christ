@@ -1,1 +1,10 @@
-/* Page-specific stylesheet: chap9. */
+/* Chapter Nine: editorial styling, scoped to this page. */
+.paper{background:linear-gradient(180deg,#fffdf8 0%,#fbf7ed 100%)}
+.paper>h2:first-child{margin:0 auto 1.35rem;max-width:24ch;padding:1.25rem 1rem 1.1rem;color:#f8f3e8;background:linear-gradient(135deg,#101c2b,#24364a);border:1px solid #b69a61;outline:1px solid rgba(182,154,97,.35);outline-offset:4px;text-align:center;font-size:clamp(1.55rem,3.5vw,2.2rem);letter-spacing:.045em;line-height:1.3}
+.paper>h2:first-child+p{max-width:58ch;margin:1.2rem auto 2rem;padding:0 0 .9rem;color:#8e713f;border-bottom:1px solid #d8c9ac;text-align:center;font:italic 1.18rem/1.55 "Crimson Pro",Georgia,serif}
+.paper>.section-label{margin:2.3rem 0 .75rem;padding:.55rem .9rem;color:#24364a;background:linear-gradient(90deg,#eee6d7,rgba(238,230,215,.2));border-left:3px solid #b69a61;font:600 .82rem/1.4 "Source Sans 3",sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.paper h3{margin:2rem auto .8rem;padding:.65em 1em .65em 1.1em;color:#24364a;background:linear-gradient(90deg,#eee6d7 0%,rgba(238,230,215,.25) 100%);border-left:3px solid #b69a61;font-size:clamp(1.15rem,2.2vw,1.4rem);line-height:1.35}
+.paper p{color:#302f2a;font-size:1.025rem;line-height:1.9}
+.paper>hr{width:100%;margin:3.4rem auto;border:0;border-top:1px solid #b69a61}
+@media(max-width:680px){.paper>h2:first-child{padding:1rem .7rem;font-size:1.55rem}.paper>h2:first-child+p{font-size:1.08rem;margin:1.1rem auto 1.7rem}.paper>.section-label{margin:1.9rem 0 .65rem;padding:.5rem .7rem}.paper h3{margin:1.7rem 0 .7rem;padding:.6em .75em;font-size:1.15rem}.paper p{font-size:1rem;line-height:1.8}}
+@media print{.paper>h2:first-child{color:#111;background:#fff;border:1px solid #999;outline:0}}
