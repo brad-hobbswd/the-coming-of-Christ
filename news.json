@@ -1,11 +1,56 @@
 {
-  "updated_utc": "2026-12-21T02:46:27.416858+00:00",
+  "updated_utc": "2026-12-21T02:51:05.198692+00:00",
   "notice": "Website updates are generated from commits to The Coming of Christ only. Related news is external reporting on biblical and historical research and relevant world developments. Headlines are not presented as proof of prophetic fulfillment.",
   "feed_status": [
     "research: 8",
     "world: 8"
   ],
   "items": [
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-2174a1bb",
+      "title": "Clean remaining author-name remnants from appendix",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/apexF.html",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: apexF.html."
+    },
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-1ef6a19f",
+      "title": "Clean remaining author-name remnants from appendix",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/apexE.html",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: apexE.html."
+    },
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-4cca0841",
+      "title": "Clean remaining author-name remnants from appendix",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/apexD.html",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: apexD.html."
+    },
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-b37d6280",
+      "title": "Clean remaining author-name remnants from appendix",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/apexC.html",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: apexC.html."
+    },
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-fd34cfb9",
+      "title": "Clean remaining author-name remnants from appendix",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/apexA.html",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: apexA.html."
+    },
     {
       "category": "project",
       "label": "Website Update",
@@ -68,51 +113,6 @@
       "link": "https://brad-hobswd.github.io/the-coming-of-Christ/apexA.html",
       "date": "2026-12-20",
       "summary": "An update was committed to The Coming of Christ website. Files changed: apexA.html."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-a36cae98",
-      "title": "Remove personal author identification from book front matter",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/acknowledge.html",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: acknowledge.html."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-03e3b2eb",
-      "title": "Remove personal author identification from book front matter",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/dedication.html",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: dedication.html."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-9bf63cb9",
-      "title": "Remove personal author identification from book front matter",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/part1.html",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: part1.html."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-9a07a0f3",
-      "title": "Remove personal author identification from book front matter",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/preface.html",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: preface.html."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-a6c4c80f",
-      "title": "Remove personal author identification from study information page",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/author.html",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: author.html."
     },
     {
       "category": "research",
@@ -216,15 +216,6 @@
     {
       "category": "world",
       "label": "World Developments",
-      "title": "US sees opening for peace between Israel, Lebanon and Syria ahead of Trump-Eisenkot summit - Ynetnews",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8td1NnM3FvUFJmd3NfbW9uT1pqUDlQOF9rQUFOcnk4SjRNcjEwM2dhYVpDTWhCS1RQYmRadkpvQnBMTmgzNExubU04SXBlNEJFUTJaQ2FFVQ?oc=5",
-      "date": "2026-12-20",
-      "source": "Ynetnews",
-      "summary": "US sees opening for peace between Israel, Lebanon and Syria ahead of Trump-Eisenkot summit Ynetnews"
-    },
-    {
-      "category": "world",
-      "label": "World Developments",
       "title": "A diplomatic breeze is blowing through Israel, but there's no change in the weather - Yahoo",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR3JLRTNlRmJDM2h1WVJudEJsdHBJVTA0bHZfUUNrVVhMXzU4elN4aHJ2dG1tYlhDdVBzekIyVF9ZVFJyeGV5Tk05RzNaQ3NOeWhLa0tXd20wa1BEV2ctd2FUcVRaZXRZS2M0WERHVFA3MWJhbDhQdVZmbV9sYm02ekp2VUxuczZIOVRaVjRiUG81OEt0dzhTa0xvUDl2ME0t?oc=5",
       "date": "2026-12-18",
@@ -234,11 +225,11 @@
     {
       "category": "world",
       "label": "World Developments",
-      "title": "White House eyes Israel-Saudi deal with Eisenkot in power - MS NOW",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkMGIwdUtyTG9JOXdlV3JtLUxhQnBwSlc4UWZjTzBvOVVQUlVidU1DTjVyYS1yU3VRRGtlcEtsd0NTMGdGSGdfWVZURFhIWThMcXppZ1NJWEhIN0s4Q19TXzlpT1V2N0tqQ3BsZi10ZldFOXhm?oc=5",
-      "date": "2026-12-18",
-      "source": "MS NOW",
-      "summary": "White House eyes Israel-Saudi deal with Eisenkot in power MS NOW"
+      "title": "US sees opening for peace between Israel, Lebanon and Syria ahead of Trump-Eisenkot summit - Ynetnews",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8td1NnM3FvUFJmd3NfbW9uT1pqUDlQOF9rQUFOcnk4SjRNcjEwM2dhYVpDTWhCS1RQYmRadkpvQnBMTmgzNExubU04SXBlNEJFUTJaQ2FFVQ?oc=5",
+      "date": "2026-12-20",
+      "source": "Ynetnews",
+      "summary": "US sees opening for peace between Israel, Lebanon and Syria ahead of Trump-Eisenkot summit Ynetnews"
     },
     {
       "category": "world",
@@ -257,6 +248,15 @@
       "date": "2026-12-19",
       "source": "The Jerusalem Post",
       "summary": "FM Yair Lapid must not turn Israel's diplomatic reset into an apology tour - opinion The Jerusalem Post"
+    },
+    {
+      "category": "world",
+      "label": "World Developments",
+      "title": "Shiri Fein Grossman explains progress of Israel-Morocco ties - The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fUHRnVzV5Z1J6X3F3YWVIWTQydmZiYkRNLWhtSUg2dUhvYV9hVnVaQkVJc1Q0dkRwazNRbGpqX09jNkFXZVhDcDFrczZfSG5CMk9RMWhqNnJvLU1M?oc=5",
+      "date": "2026-12-17",
+      "source": "The Jerusalem Post",
+      "summary": "Shiri Fein Grossman explains progress of Israel-Morocco ties The Jerusalem Post"
     }
   ]
 }
