@@ -10,7 +10,6 @@ on:
       - "news.json"
       - "search-index.json"
 
-# Prevent overlapping refresh jobs from racing to push generated files.
 concurrency:
   group: coming-of-christ-news-refresh
   cancel-in-progress: false
@@ -23,29 +22,39 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Refresh dated news feed
-        run: python scripts/update_news.py
-      - name: Build complete site search index
-        run: python scripts/build_search_index.py
-      - name: Commit generated indexes
+      - name: Refresh and publish generated indexes
+        shell: bash
         run: |
-          if [[ -n "$(git status --porcelain news.json search-index.json)" ]]; then
+          set -e
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+
+            python scripts/update_news.py
+            python scripts/build_search_index.py
+
+            if [[ -z "$(git status --porcelain news.json search-index.json)" ]]; then
+              echo "Generated indexes are already current."
+              exit 0
+            fi
+
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add news.json search-index.json
             git commit -m "Refresh news and full-site search indexes"
-            for attempt in 1 2 3 4 5; do
-              git fetch origin main
-              git rebase origin/main
-              if git push; then
-                exit 0
-              fi
-              echo "Push attempt $attempt failed; retrying after refreshing main."
-              sleep 2
-            done
-            echo "Unable to push generated indexes after five attempts."
-            exit 1
-          fi
+
+            if git push origin HEAD:main; then
+              echo "Generated indexes published successfully."
+              exit 0
+            fi
+
+            echo "Concurrent update detected; retrying from latest main (attempt $attempt)."
+          done
+
+          echo "Could not publish generated indexes after five attempts."
+          exit 1
