@@ -1,11 +1,29 @@
 {
-  "updated_utc": "2026-12-21T00:11:18.537139+00:00",
+  "updated_utc": "2026-12-21T00:15:14.791766+00:00",
   "notice": "Website updates are generated from commits to The Coming of Christ only. Related news is external reporting on biblical and historical research and relevant world developments. Headlines are not presented as proof of prophetic fulfillment.",
   "feed_status": [
     "research: 8",
     "world: 8"
   ],
   "items": [
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-94269e2d",
+      "title": "Add clickable Scripture popups",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: scripture-popups.js."
+    },
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-4c7638e4",
+      "title": "Style historical and scriptural reference sections",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
+      "date": "2026-12-20",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: style.css."
+    },
     {
       "category": "project",
       "label": "Website Update",
@@ -97,24 +115,6 @@
       "summary": "An update was committed to The Coming of Christ website. Files changed: contents.html."
     },
     {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-794828b1",
-      "title": "Style the Table of Contents page",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: style.css."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-fea3170c",
-      "title": "Correct Chapter Three page metadata",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/chap3.html",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: chap3.html."
-    },
-    {
       "category": "research",
       "label": "Biblical & Historical Research",
       "title": "Does Archaeology Prove the Bible Is True? What Dinesh D’Souza Discovered. - Harvest.org",
@@ -189,15 +189,6 @@
     {
       "category": "world",
       "label": "World Developments",
-      "title": "How Trump Changed the Mediation Scene in the Middle East - The Cairo Review of Global Affairs",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZi1OM1VWQzl3bzdfUnNBSVZmRVRodHJObWtJbVNqbGllWG1PLUxSYU5pQXRCMGwzTzZnSGllR0R6LWNKSXlMRVhJLWc3UE1YWXFzNHp6TFpWVEpaNVJmSHM4MWc5MWRKMk5nSUtoUEhIRHFaT1hrdWJid1k0THA2TmdSdm5PZndXN3BfczRscHpiUE9yamEwYlAyQQ?oc=5",
-      "date": "2026-12-20",
-      "source": "The Cairo Review of Global Affairs",
-      "summary": "How Trump Changed the Mediation Scene in the Middle East The Cairo Review of Global Affairs"
-    },
-    {
-      "category": "world",
-      "label": "World Developments",
       "title": "French foreign minister confronts diplomatic differences on fence-mending visit to Israel - France 24",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLVFCVnA5T1dDOW9FMzhlbHJCVFI3aVFONTQ0cXh5TnBvXzc5T2l0Y1NvTnhnSTlrdzMxV09wM0FZN1E1YTlhNERfXzgyZTBBTWJkYVhBTWx6UENDazBtc0Eyd0h6alZ1UERhdnNDVWstWmtKTi15eUZlWTQ2ZVNFRFBIRHQxT3BhaXN2YmNZN1BwaGg5R3hvMUFjTEhseUQyVUQ4N2pTYkpycmdHM0t4ZkZTR2h4UkZOZzkzSmxlamg?oc=5",
       "date": "2026-12-20",
@@ -207,56 +198,65 @@
     {
       "category": "world",
       "label": "World Developments",
-      "title": "French FM Barrot Visits Israel As Paris And Jerusalem Seek Diplomatic Reset - i24NEWS",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX2ZEQ1ZQZFNqOGhsTU12dURjc2JQQi0yZm1ZYVBObFBJQkY3NVFoQzNEWDBRQ0xJNXZWODcycWw4dkp0bEg5VFQ5alJYMkZfcHNiOHQ2ZkFZSG9hWFhFY1pqMUlXUGZVRHlzMUpTRktXSUdHNVpjRmZlSkM3NTdzcm84QVBwQWpNZGUxOGpxTVRSTjhTQ2syam1DNjl0WDFsMW9VOWl2UWhyNWVUZGJoOGlOMUZmWnJDQV9zRThRSzJjVGNFLXZj?oc=5",
-      "date": "2026-12-20",
-      "source": "i24NEWS",
-      "summary": "French FM Barrot Visits Israel As Paris And Jerusalem Seek Diplomatic Reset i24NEWS"
+      "title": "Gadi Eisenkot must seize the moment for Israel and win back the West - The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6WkNTcDhvTGU3Z240Uk5oM2FnSzBZV2l4LTJERGpKakpscTBUNU5EXzl5ajFhMVF0RFhwbEdvLXZENEN3dTNuaXFhSXVHajhiX0dTaXJ1Zw?oc=5",
+      "date": "2026-12-18",
+      "source": "The Jerusalem Post",
+      "summary": "Gadi Eisenkot must seize the moment for Israel and win back the West The Jerusalem Post"
     },
     {
       "category": "world",
       "label": "World Developments",
-      "title": "UK to push Gadi Eisenkot gov't to reopen British consulate in east Jerusalem - The Jerusalem Post",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GdnZ5cGtXQzNWWUxCdXBraXRzdTNQMlZMdUp5WmpLSFdKcUFyVkl6YTFiemN6UlE1ZzF5YXdHdmg5T19mb3FQUDRrNG0wQXZRRU9tWTNkUGpjLXlQUDBETlppTHhyZ2hjNmV0b0l1eDJDUV9LU1lNSkJaSQ?oc=5",
+      "title": "Lapid trades accusations with French FM in Jerusalem as countries look to mend ties - The Times of Israel",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbS1JMG45WGdueEMtYi1VSTRZemk5X2t2bVBtcHpfQUh6cDhzWlJ6aTcxUXNGa0JERHh3cWR1VjBZa3RBbFFDX2t6RFBVYlk3OEo0N0Q2OE5OeXVHaFRFdGtUempTRElDQ3RQNEVjdW9RTGo0NnNHWmxGR2JhS3Z2cDQxc2h4aHIzVDl3TWZBUXlnQ21vQUhPWFJSRk1hbGpLSlhHQ3hYRU9VeV9GSHQ3TGdZQljSAboBQVVfeXFMTXB0VUhwa3h6cUJrYXBMblExUXJ6Y2RGdFc3NS03REp3blVaQUMwOWN4dHB5bUhtdVlJeVB5V0V6eG5SWWU0SDctNFY1dV8yQlRkVEJZYTdhcEl4TTNxUGI2dnRzTjh3WE9SSkpYZkNtckh4cGgwNUcwNjhYVXE5SXlCVGpYX0M5MUljb3hpTGFPZTNYcEkwaEgxdzNYSnBhV19qTDQ4eWNHUnpxVUpGcFM2VFlfLUJTTTRR?oc=5",
+      "date": "2026-12-20",
+      "source": "The Times of Israel",
+      "summary": "Lapid trades accusations with French FM in Jerusalem as countries look to mend ties The Times of Israel"
+    },
+    {
+      "category": "world",
+      "label": "World Developments",
+      "title": "Middle East on Edge: Israel-Syria Crisis Erupts, Iran Raises Stakes, Trump Pushes for Peace - CBN.com",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPODBYZlhYRnhjcEoyMjVLZ3BUdmQxbk93WFlBaDdUdF9pZHZjeUFySC01T0R6RTdZNUN1TVpSRGN4enpOeFRGR2ZLb1NtbEtTRDl1b2pZOWJWSXJIMk93X0I3ZzM3QnV1WjZFbzJVbHA4N1hIYllXWEFZeDl3eVBNVE9pUTBXT0w3VXctV3UtNDRGV2NVZmwwUnI3ckxZNF9oM01Rak5VcEY3d1Nsc3c?oc=5",
+      "date": "2026-12-17",
+      "source": "CBN.com",
+      "summary": "Middle East on Edge: Israel-Syria Crisis Erupts, Iran Raises Stakes, Trump Pushes for Peace CBN.com"
+    },
+    {
+      "category": "world",
+      "label": "World Developments",
+      "title": "A diplomatic breeze is blowing through Israel, but there's no change in the weather - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR3JLRTNlRmJDM2h1WVJudEJsdHBJVTA0bHZfUUNrVVhMXzU4elN4aHJ2dG1tYlhDdVBzekIyVF9ZVFJyeGV5Tk05RzNaQ3NOeWhLa0tXd20wa1BEV2ctd2FUcVRaZXRZS2M0WERHVFA3MWJhbDhQdVZmbV9sYm02ekp2VUxuczZIOVRaVjRiUG81OEt0dzhTa0xvUDl2ME0t?oc=5",
+      "date": "2026-12-18",
+      "source": "Yahoo",
+      "summary": "A diplomatic breeze is blowing through Israel, but there's no change in the weather Yahoo"
+    },
+    {
+      "category": "world",
+      "label": "World Developments",
+      "title": "Diplomacy under fire: Gideon Sa'ar on Iran, Europe, and the battles Israel cannot afford to lose - The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83Z3RDaUNRUGVQeEd4cV9sWjVMdW1wTGQ1TlNINUVBRElmWEJkay0tb292R09FWTlSc0U1QktDMUQzQ2VIZ1NybDdkSzlKNWhvTzVkXzdWRE9IT2Zz?oc=5",
+      "date": "2026-12-18",
+      "source": "The Jerusalem Post",
+      "summary": "Diplomacy under fire: Gideon Sa'ar on Iran, Europe, and the battles Israel cannot afford to lose The Jerusalem Post"
+    },
+    {
+      "category": "world",
+      "label": "World Developments",
+      "title": "FM Yair Lapid must not turn Israel's diplomatic reset into an apology tour - opinion - The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lQzBaRXczY2pYMElTVDFMSG5MLUhkcTlFVHF2ZWxMMlhtVHA2cjZFZDVscmJqVzJ4RFJ3My1WSWdORVo3cmlLeUdzQy1NMHFieUF6T1hsWQ?oc=5",
       "date": "2026-12-19",
       "source": "The Jerusalem Post",
-      "summary": "UK to push Gadi Eisenkot gov't to reopen British consulate in east Jerusalem The Jerusalem Post"
+      "summary": "FM Yair Lapid must not turn Israel's diplomatic reset into an apology tour - opinion The Jerusalem Post"
     },
     {
       "category": "world",
       "label": "World Developments",
-      "title": "Interview – Nora Maher - E-International Relations",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MQi1xdVNVcGZqalFnajZrQlNIUEp3ZUh1TjY1Ny01R3o4YktOQVlzM1EyTmk1eDZMSnV2S2dpWklaS2lsNlB4cDl3cGMwSXJhaE1hUW1B?oc=5",
+      "title": "Can Gadi Eisenkot repair Israel's diplomatic ties with Europe, Arab world? - The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EUWdFTmIzY3Ytbl9OT3hkSjNReGh2MWl4a01rT3d5U0dzVXktbnppa0xvZGNKMVk5cUtkNmZnQlJUdWpwT0dIT2cyaW1SOVdsVS04ZHlNS3FEVnAw?oc=5",
       "date": "2026-12-17",
-      "source": "E-International Relations",
-      "summary": "Interview – Nora Maher E-International Relations"
-    },
-    {
-      "category": "world",
-      "label": "World Developments",
-      "title": "Israel, UAE agree to work toward reviving regional cooperation forums - Middle East Monitor",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQVRqeWdEa0FWVkhfUzJrdk1oREhzdVBoOEhjTUVBQ2x6cWQ1LW5BdC1xVXFDVEZlVUFwSXVEYVNjT1d2RnkzbDkzTy1vZE15Zjc0N256TkUxczkwamtOYkJ0RXR2ZmQ4UmhjRlpoRmFSTERMOWhHdkFqdDFSc0lnVkhYcmVHc0FLWFVJdEZBZTkzd1BfVHRwYVMxSVdTSEdzTmFRU3RmQW9fV3RwZV9SZE130gG3AUFVX3lxTE13OWIwdnFQaWdIQUN1cklHNVBFUHZZaUJHdVhhdy1uWWx0d0M0bC1PQlB1cVBxYVk0dURjMWFBYVBWSWYyRXFBeTJoN3NYRm80MWJzR0xwRHEtZVZONnAyQk5VcjBJaF9aWjlINWZfV0VlSkhPYU8wVTJQOHJnVE14clotQ1dZT3l2S0tNbkhLa3JNZU9vTmFhNWtUOS1SVjRHQXRkbFhaQ1pXV1l3NFdIVkplVXZZcw?oc=5",
-      "date": "2026-12-17",
-      "source": "Middle East Monitor",
-      "summary": "Israel, UAE agree to work toward reviving regional cooperation forums Middle East Monitor"
-    },
-    {
-      "category": "world",
-      "label": "World Developments",
-      "title": "Conflicts to Watch in 2027 - Council on Foreign Relations",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uSWF4VFdQbVdORGN2VF9ULVZEUmxIa0dXRHo1R19GRF9YcVhRQVBEOXNIcm9Rb0ZoUVhLS2o4TUNqYWRhNENzanBwR2p6Z19IZFlzNTN5WjljNTFQNDhhMXhxbVU?oc=5",
-      "date": "2026-12-17",
-      "source": "Council on Foreign Relations",
-      "summary": "Conflicts to Watch in 2027 Council on Foreign Relations"
-    },
-    {
-      "category": "world",
-      "label": "World Developments",
-      "title": "What Israel’s new Eisenkot government means for the region and the world - Atlantic Council",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTEJOcy1PS0ZGcjRVN191eHJpU1ZwbnAzbXV6MWNqYVZuMkRyLUdCN0pEb1JLbl9CQUEzRFo0U2hWWkFQdUc0c3ROMkRMYUF3Tnh2UzJLbTZ2bVoyNXZaTHJabnhsY050dkxCMlVuVFlJOUVnYlhfT01ybWZIMjBIQkpobmdLYkFyWkhzTUNkdVFpU21iLUEyTS1SWF9PWHhXdTJHai0zOWt6ZjBKZmR0cDFCTmZyZw?oc=5",
-      "date": "2026-12-10",
-      "source": "Atlantic Council",
-      "summary": "What Israel’s new Eisenkot government means for the region and the world Atlantic Council"
+      "source": "The Jerusalem Post",
+      "summary": "Can Gadi Eisenkot repair Israel's diplomatic ties with Europe, Arab world? The Jerusalem Post"
     }
   ]
 }
