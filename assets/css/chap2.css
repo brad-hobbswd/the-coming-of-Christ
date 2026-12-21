@@ -1,1 +1,11 @@
-/* Page-specific stylesheet: chap2. */
+/* Chapter Two: editorial styling, scoped to this page. */
+.paper{background:linear-gradient(180deg,#fffdf8 0%,#fbf7ed 100%)}
+.paper>h2:first-child{margin:0 auto 1.35rem;max-width:18ch;padding:1.25rem 1rem 1.1rem;color:#f8f3e8;background:linear-gradient(135deg,#101c2b,#24364a);border:1px solid #b69a61;outline:1px solid rgba(182,154,97,.35);outline-offset:4px;text-align:center;font-size:clamp(1.7rem,3.7vw,2.35rem);letter-spacing:.055em}
+.paper>.section-label:first-of-type{margin:2rem 0 .35rem;color:#9a7940;font-size:.76rem;letter-spacing:.28em}
+.paper>.section-label:first-of-type+p{max-width:40ch;margin:.3rem auto 2.3rem;padding:0 0 1.4rem;border-bottom:1px solid #d8c9ac;color:#3d4650;font:italic 1.35rem/1.45 "Crimson Pro",Georgia,serif;text-align:center;text-indent:0}
+.paper h3{margin:2.35em auto .85em;padding:.72em 1em .72em 1.15em;max-width:70ch;color:#24364a;background:linear-gradient(90deg,#eee6d7 0%,rgba(238,230,215,.28) 100%);border-left:3px solid #b69a61;text-align:left;font-size:clamp(1.25rem,2.5vw,1.55rem);line-height:1.28}
+.paper p{color:#302f2a;font-size:1.025rem;line-height:1.88}
+.paper>hr{width:100%;margin:3.4rem auto;border:0;border-top:1px solid #b69a61}
+.paper>h2:last-of-type{margin:2.4rem auto .5rem;padding:1.1rem 1rem;max-width:32ch;color:#f8f3e8;background:#101c2b;border:1px solid #b69a61;text-align:center;font-size:clamp(1.25rem,2.8vw,1.75rem);letter-spacing:.08em}
+@media(max-width:680px){.paper>h2:first-child{padding:1rem .7rem;font-size:1.7rem}.paper>.section-label:first-of-type+p{font-size:1.2rem;margin-bottom:1.8rem}.paper h3{margin:2rem 0 .75rem;padding:.68em .8em;font-size:1.25rem}.paper p{font-size:1rem;line-height:1.78}.paper>h2:last-of-type{font-size:1.3rem}}
+@media print{.paper>h2:first-child,.paper>h2:last-of-type{color:#111;background:#fff;border:1px solid #999;outline:0}}
