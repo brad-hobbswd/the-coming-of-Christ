@@ -116,3 +116,97 @@ body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
  .toc-paper>.toc-entry+p:not(.toc-entry){padding-left:.35em;font-size:.91rem}
  .toc-paper ul{padding:1em 1.2em}
 }
+
+
+/* DESKTOP AND SITE-WIDE PRESENTATION PASS */
+:root {
+  color-scheme: light;
+  --reading-width: 70ch;
+}
+html { scroll-padding-top: 2rem; }
+body { min-width: 320px; }
+.nav {
+  width: 100%;
+  max-width: 1240px;
+  padding-inline: clamp(18px, 3vw, 36px);
+}
+.navlinks { gap: clamp(12px, 1.7vw, 22px); }
+.navlinks a { white-space: nowrap; }
+.brand { flex-shrink: 0; }
+.hero h1 { max-width: 22ch; }
+.page { width: min(100%, 1040px); }
+.paper {
+  border-radius: 2px;
+  padding: clamp(30px, 5.5vw, 76px);
+}
+.paper > p,
+.paper > ul,
+.paper > ol {
+  max-width: var(--reading-width);
+  margin-left: auto;
+  margin-right: auto;
+}
+.paper p {
+  hanging-punctuation: first last;
+  orphans: 3;
+  widows: 3;
+}
+.paper .section-label {
+  max-width: none;
+}
+.paper .section-label + p {
+  max-width: 62ch;
+  margin: .35em auto 1.65em;
+  color: #5f594e;
+  font: italic 1.16rem/1.55 "Crimson Pro", Georgia, serif;
+  text-align: center;
+  text-indent: 0;
+}
+.paper h2 + p,
+.paper h3 + p { margin-top: .65em; }
+.paper blockquote {
+  max-width: 64ch;
+  border-radius: 0 2px 2px 0;
+}
+.paper table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.paper img,
+.paper video,
+.paper iframe { max-width: 100%; }
+.paper a { overflow-wrap: anywhere; }
+.site-footer { line-height: 1.75; }
+@media (min-width: 901px) {
+  .nav { min-height: 78px; }
+  .navlinks { justify-content: flex-end; }
+  .page { margin-top: 48px; margin-bottom: 82px; }
+  .paper { padding: clamp(48px, 5vw, 76px); }
+}
+@media (max-width: 1100px) and (min-width: 901px) {
+  .nav { gap: 16px; }
+  .brand { font-size: 1.05rem; letter-spacing: .055em; }
+  .navlinks { gap: 12px; }
+  .navlinks a { font-size: .76rem; letter-spacing: .045em; }
+}
+@media (max-width: 680px) {
+  .page { margin: 24px auto 48px; padding-inline: 14px; }
+  .paper { padding: 26px 21px; }
+  .paper p { text-align: left; text-indent: 1em; }
+  .paper .section-label + p { text-align: center; text-indent: 0; }
+  .paper blockquote { margin-inline: 0; padding: 15px 18px; }
+}
+@media (max-width: 420px) {
+  .brand { max-width: 68vw; font-size: 1rem; }
+  .hero h1 { overflow-wrap: anywhere; }
+  .paper { padding: 23px 17px; }
+}
+@media print {
+  body { background: #fff; color: #111; }
+  .site-header, .hero, .back, .site-footer { display: none !important; }
+  .page { width: 100%; max-width: none; margin: 0; padding: 0; }
+  .paper { border: 0; outline: 0; box-shadow: none; padding: 0; }
+  .paper p { color: #111; }
+}
