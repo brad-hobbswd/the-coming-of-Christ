@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-22T01:38:33.272805+00:00",
+  "updated_utc": "2026-12-22T01:38:48.702302+00:00",
   "notice": "Website updates are generated from commits to The Coming of Christ only. Related news is external reporting on biblical and historical research and relevant world developments. Headlines are not presented as proof of prophetic fulfillment.",
   "feed_status": [
     "research: 8",
@@ -216,6 +216,15 @@
     {
       "category": "world",
       "label": "World Developments",
+      "title": "Barrot pledges renewed ties with Israel, increased pressure on Iran in meeting with Lapid - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTDg4NGZwZHRxMlo0ZVBwNWtoM2J0TlltMk9LRzg5S1lUUjBHMUFHQVNJQzVueDBPVExzX1lCckhyd0RYemdyT2JzbTJWSDR1dFljeUlaeWpjOUJ4T2dLNXNROHp0TU5nTWJCM3ZxaXFGNVc0ZXBTbEpKYW53UDgySVFEMXlHc3RGa29zUDFmYWdrZC1TVDk4Z2hR?oc=5",
+      "date": "2026-12-21",
+      "source": "Yahoo",
+      "summary": "Barrot pledges renewed ties with Israel, increased pressure on Iran in meeting with Lapid Yahoo"
+    },
+    {
+      "category": "world",
+      "label": "World Developments",
       "title": "Diplomacy under fire: Gideon Sa'ar on Iran, Europe, and the battles Israel cannot afford to lose - The Jerusalem Post",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83Z3RDaUNRUGVQeEd4cV9sWjVMdW1wTGQ1TlNINUVBRElmWEJkay0tb292R09FWTlSc0U1QktDMUQzQ2VIZ1NybDdkSzlKNWhvTzVkXzdWRE9IT2Zz?oc=5",
       "date": "2026-12-18",
@@ -248,15 +257,6 @@
       "date": "2026-12-19",
       "source": "The Jerusalem Post",
       "summary": "FM Yair Lapid must not turn Israel's diplomatic reset into an apology tour - opinion The Jerusalem Post"
-    },
-    {
-      "category": "world",
-      "label": "World Developments",
-      "title": "France moves to lift Israel sanctions, strengthen cooperation against Iran - The Jerusalem Post",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NRHlwSjVndUd4V2Ryc1d1WHYwZTFndU1FbXRId0lXME1tYkdYa1RaR29TSW81VlJiLVVpSFF4YVVOVFNSVG5ZY1U4THN5NDFUUnpsOElhNzFZYUMt?oc=5",
-      "date": "2026-12-21",
-      "source": "The Jerusalem Post",
-      "summary": "France moves to lift Israel sanctions, strengthen cooperation against Iran The Jerusalem Post"
     }
   ]
 }
