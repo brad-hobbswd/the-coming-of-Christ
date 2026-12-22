@@ -468,3 +468,28 @@
   .library-head h2 { font-size: clamp(1.8rem, 8vw, 2.2rem); }
   .chapter-ref { font-size: .84rem; }
 }
+
+/* HOMEPAGE BOOK BANNER */
+.intro.intro-banner {
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  line-height: 0;
+  overflow: hidden;
+  background: var(--navy);
+  border-bottom: 1px solid var(--gold);
+}
+.intro.intro-banner::before,
+.intro.intro-banner::after {
+  display: none;
+  content: none;
+}
+.intro-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: none;
+  margin: 0;
+  object-fit: contain;
+}
