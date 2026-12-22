@@ -1,1 +1,28 @@
-/* Page-specific stylesheet: preface. */
+/* Preface page: refined editorial styling in the established navy, antique-gold, and parchment theme. */
+.hero{padding:clamp(44px,6vw,68px) 22px clamp(40px,5vw,58px);background:linear-gradient(145deg,#101c2b,#18283a);border-bottom:1px solid #a98a50}
+.hero:before,.hero:after{content:"";display:block;width:min(520px,72%);height:1px;margin:0 auto;background:linear-gradient(90deg,transparent,rgba(217,201,159,.75),transparent)}
+.hero:before{margin-bottom:24px}.hero:after{margin-top:26px}
+.hero .eyebrow{color:#d9c99f;letter-spacing:.23em}
+.hero h1{color:#fbf7ed;font-size:clamp(2.7rem,6vw,4.3rem);letter-spacing:.07em}
+.hero .subtitle{max-width:720px;color:#e5dcc8;font-size:clamp(1.12rem,2.2vw,1.42rem)}
+.page{max-width:1000px;margin:46px auto 82px;padding:0 30px}
+.back{display:inline-flex;align-items:center;gap:8px;margin:0 0 22px;padding:9px 13px;border:1px solid #d4c7ae;background:#fbf7ed;color:#765d32;font-size:.76rem;letter-spacing:.09em;text-decoration:none;transition:background .2s ease,border-color .2s ease}
+.back:hover{background:#eee6d7;border-color:#a98a50}
+.paper{position:relative;overflow:hidden;background:#fbf7ed;border:1px solid #d4c7ae;outline:1px solid rgba(169,138,80,.22);outline-offset:5px;box-shadow:0 16px 40px rgba(48,38,20,.09);padding:clamp(34px,6vw,78px)}
+.paper:before{content:"";display:block;width:82px;height:2px;margin:0 auto 30px;background:#a98a50}
+.paper>p:first-child{max-width:none;margin:0 auto 2.4rem;padding:0 0 1rem;border-bottom:1px solid #d4c7ae;color:#8a7046;font:700 .78rem/1.4 "Source Sans 3",sans-serif;letter-spacing:.2em;text-align:center;text-indent:0;text-transform:uppercase}
+.paper>p:not(:first-child){max-width:68ch;margin:0 auto 1.35em;color:#302e28;font:400 clamp(1.04rem,1.35vw,1.12rem)/1.92 "Source Serif 4",Georgia,serif;text-align:justify;text-indent:1.45em;hyphens:auto}
+.paper>p:last-child{margin-bottom:0}
+.paper>p:nth-last-child(2),.paper>p:last-child{max-width:58ch;color:#5b4c31;text-align:center;text-indent:0;font-family:"Crimson Pro",Georgia,serif;font-size:1.2rem}
+.paper>p:last-child{font-weight:600;font-size:1rem;letter-spacing:.04em}
+.site-footer{margin-top:0}
+@media(max-width:680px){
+ .hero{padding:40px 17px}.hero:before{margin-bottom:18px}.hero:after{margin-top:20px}
+ .page{margin:25px auto 52px;padding:0 16px}
+ .paper{padding:28px 21px}
+ .paper>p:not(:first-child){font-size:1.03rem;line-height:1.82;text-align:left;text-indent:1em}
+ .paper>p:nth-last-child(2),.paper>p:last-child{text-align:center;text-indent:0}
+ .back{margin-bottom:18px}
+}
+@media(max-width:420px){.page{padding:0 12px}.paper{padding:24px 17px}.hero h1{font-size:2.45rem}}
+@media(prefers-reduced-motion:reduce){.back{transition:none}}
