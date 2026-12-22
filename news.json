@@ -1,11 +1,65 @@
 {
-  "updated_utc": "2026-12-22T01:38:48.702302+00:00",
+  "updated_utc": "2026-12-22T01:46:01.471486+00:00",
   "notice": "Website updates are generated from commits to The Coming of Christ only. Related news is external reporting on biblical and historical research and relevant world developments. Headlines are not presented as proof of prophetic fulfillment.",
   "feed_status": [
     "research: 8",
     "world: 8"
   ],
   "items": [
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-c7c5864e",
+      "title": "Apply shared site-wide visual consistency",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/apexD.html",
+      "date": "2026-12-21",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: apexD.html."
+    },
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-7d43e23d",
+      "title": "Apply shared site-wide visual consistency",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/apexC.html",
+      "date": "2026-12-21",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: apexC.html."
+    },
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-bbf9395b",
+      "title": "Apply shared site-wide visual consistency",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/apexB.html",
+      "date": "2026-12-21",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: apexB.html."
+    },
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-9ddd8d86",
+      "title": "Apply shared site-wide visual consistency",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/apexA.html",
+      "date": "2026-12-21",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: apexA.html."
+    },
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-00ea3320",
+      "title": "Apply shared site-wide visual consistency",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/acknowledge.html",
+      "date": "2026-12-21",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: acknowledge.html."
+    },
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-88940ca6",
+      "title": "Add shared site-wide visual consistency stylesheet",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
+      "date": "2026-12-21",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: site-consistency.css."
+    },
     {
       "category": "project",
       "label": "Website Update",
@@ -59,60 +113,6 @@
       "link": "https://brad-hobswd.github.io/the-coming-of-Christ/the-book.html",
       "date": "2026-12-21",
       "summary": "An update was committed to The Coming of Christ website. Files changed: the-book.html."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-013a3bde",
-      "title": "Add files via upload",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
-      "date": "2026-12-21",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: The Coming of Christ_ A Biblical Journey.png."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-6835e486",
-      "title": "Keep banner within homepage title area",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
-      "date": "2026-12-21",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: index.css."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-9ad7931c",
-      "title": "Limit book banner replacement to title and subtitle area",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/index.html",
-      "date": "2026-12-21",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: index.html."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-f71e4b9f",
-      "title": "Style responsive homepage book banner",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
-      "date": "2026-12-21",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: index.css."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-e2dd3594",
-      "title": "Replace homepage intro with book banner",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/index.html",
-      "date": "2026-12-21",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: index.html."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-438eef36",
-      "title": "Add files via upload",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
-      "date": "2026-12-21",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: The Coming of Christ_ A Biblical Banner.png."
     },
     {
       "category": "research",
@@ -225,15 +225,6 @@
     {
       "category": "world",
       "label": "World Developments",
-      "title": "Diplomacy under fire: Gideon Sa'ar on Iran, Europe, and the battles Israel cannot afford to lose - The Jerusalem Post",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83Z3RDaUNRUGVQeEd4cV9sWjVMdW1wTGQ1TlNINUVBRElmWEJkay0tb292R09FWTlSc0U1QktDMUQzQ2VIZ1NybDdkSzlKNWhvTzVkXzdWRE9IT2Zz?oc=5",
-      "date": "2026-12-18",
-      "source": "The Jerusalem Post",
-      "summary": "Diplomacy under fire: Gideon Sa'ar on Iran, Europe, and the battles Israel cannot afford to lose The Jerusalem Post"
-    },
-    {
-      "category": "world",
-      "label": "World Developments",
       "title": "Gadi Eisenkot must seize the moment for Israel and win back the West - The Jerusalem Post",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6WkNTcDhvTGU3Z240Uk5oM2FnSzBZV2l4LTJERGpKakpscTBUNU5EXzl5ajFhMVF0RFhwbEdvLXZENEN3dTNuaXFhSXVHajhiX0dTaXJ1Zw?oc=5",
       "date": "2026-12-18",
@@ -257,6 +248,15 @@
       "date": "2026-12-19",
       "source": "The Jerusalem Post",
       "summary": "FM Yair Lapid must not turn Israel's diplomatic reset into an apology tour - opinion The Jerusalem Post"
+    },
+    {
+      "category": "world",
+      "label": "World Developments",
+      "title": "Israel at a Crossroads: What Should We Expect from a Government Led by Gadi Eisenkot? - CSIS | Center for Strategic and International Studies",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLVZoSHBkczVxc1dWeHFtNDJMZDdQLV9FRnNUWXMzc052aTZEMFduTGpUNEJNWHAwNnN6MXdZbVJMVWVJbVJxQ2MyT19STFRaX2VXTzUyNU9wT01Ha2tUWGprM1Z1czYteDZEUnJDTENzT09QVUxLcVJJSWFXcUZaeExZaEE3eE9MS3FCdHZyRlJITkd2QU5zZ3BuRi12UnM?oc=5",
+      "date": "2026-12-03",
+      "source": "CSIS | Center for Strategic and International Studies",
+      "summary": "Israel at a Crossroads: What Should We Expect from a Government Led by Gadi Eisenkot? CSIS | Center for Strategic and International Studies"
     }
   ]
 }
