@@ -469,14 +469,10 @@
   .chapter-ref { font-size: .84rem; }
 }
 
-/* HOMEPAGE BOOK BANNER */
+/* HOMEPAGE TITLE AND SUBTITLE BANNER ONLY */
 .intro.intro-banner {
-  display: block;
-  width: 100%;
-  padding: 0;
-  margin: 0;
-  line-height: 0;
-  overflow: hidden;
+  padding: 38px 24px 30px;
+  line-height: 1.65;
   background: var(--navy);
   border-bottom: 1px solid var(--gold);
 }
@@ -487,9 +483,11 @@
 }
 .intro-banner img {
   display: block;
-  width: 100%;
+  width: min(100%, 1000px);
   height: auto;
-  max-width: none;
-  margin: 0;
+  margin: 0 auto;
   object-fit: contain;
+}
+@media (max-width: 680px) {
+  .intro.intro-banner { padding: 30px 14px 26px; }
 }
