@@ -1,11 +1,47 @@
 {
-  "updated_utc": "2026-12-22T01:11:06.066033+00:00",
+  "updated_utc": "2026-12-22T01:12:31.799329+00:00",
   "notice": "Website updates are generated from commits to The Coming of Christ only. Related news is external reporting on biblical and historical research and relevant world developments. Headlines are not presented as proof of prophetic fulfillment.",
   "feed_status": [
     "research: 8",
     "world: 8"
   ],
   "items": [
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-10cbfadf",
+      "title": "Link homepage to dedicated book page",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/index.html",
+      "date": "2026-12-21",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: index.html."
+    },
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-e50c0a3c",
+      "title": "Add responsive navigation to book page",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
+      "date": "2026-12-21",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: the-book.js."
+    },
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-b4fb73a9",
+      "title": "Style dedicated book presentation page",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/",
+      "date": "2026-12-21",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: the-book.css."
+    },
+    {
+      "category": "project",
+      "label": "Website Update",
+      "reference": "COMMIT-ff694132",
+      "title": "Create dedicated book presentation page",
+      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/the-book.html",
+      "date": "2026-12-21",
+      "summary": "An update was committed to The Coming of Christ website. Files changed: the-book.html."
+    },
     {
       "category": "project",
       "label": "Website Update",
@@ -77,42 +113,6 @@
       "link": "https://brad-hobswd.github.io/the-coming-of-Christ/contents.html",
       "date": "2026-12-20",
       "summary": "An update was committed to The Coming of Christ website. Files changed: contents.html."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-2174a1bb",
-      "title": "Clean remaining author-name remnants from appendix",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/apexF.html",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: apexF.html."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-1ef6a19f",
-      "title": "Clean remaining author-name remnants from appendix",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/apexE.html",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: apexE.html."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-4cca0841",
-      "title": "Clean remaining author-name remnants from appendix",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/apexD.html",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: apexD.html."
-    },
-    {
-      "category": "project",
-      "label": "Website Update",
-      "reference": "COMMIT-b37d6280",
-      "title": "Clean remaining author-name remnants from appendix",
-      "link": "https://brad-hobswd.github.io/the-coming-of-Christ/apexC.html",
-      "date": "2026-12-20",
-      "summary": "An update was committed to The Coming of Christ website. Files changed: apexC.html."
     },
     {
       "category": "research",
@@ -189,11 +189,11 @@
     {
       "category": "world",
       "label": "World Developments",
-      "title": "Lapid trades accusations with French FM in Jerusalem as countries look to mend ties - The Times of Israel",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbS1JMG45WGdueEMtYi1VSTRZemk5X2t2bVBtcHpfQUh6cDhzWlJ6aTcxUXNGa0JERHh3cWR1VjBZa3RBbFFDX2t6RFBVYlk3OEo0N0Q2OE5OeXVHaFRFdGtUempTRElDQ3RQNEVjdW9RTGo0NnNHWmxGR2JhS3Z2cDQxc2h4aHIzVDl3TWZBUXlnQ21vQUhPWFJSRk1hbGpLSlhHQ3hYRU9VeV9GSHQ3TGdZQljSAboBQVVfeXFMTXB0VUhwa3h6cUJrYXBMblExUXJ6Y2RGdFc3NS03REp3blVaQUMwOWN4dHB5bUhtdVlJeVB5V0V6eG5SWWU0SDctNFY1dV8yQlRkVEJZYTdhcEl4TTNxUGI2dnRzTjh3WE9SSkpYZkNtckh4cGgwNUcwNjhYVXE5SXlCVGpYX0M5MUljb3hpTGFPZTNYcEkwaEgxdzNYSnBhV19qTDQ4eWNHUnpxVUpGcFM2VFlfLUJTTTRR?oc=5",
-      "date": "2026-12-20",
-      "source": "The Times of Israel",
-      "summary": "Lapid trades accusations with French FM in Jerusalem as countries look to mend ties The Times of Israel"
+      "title": "Can Trump and Eisenkot turn military gains into diplomatic agreements? - CNN",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN3ZBU2hfUS1xUnl4X3U3X2JTMUh5dDJtcGVvc0k4Yl9weDUxc2pycGhEdU9tamVwV1paalVFaFV4VnpaUEMwRVN3TmxLWnkzRkFWcFdGbXNrbnFNZVJfRVhESVlEVklodTJ5akFuZUVwd3dweHhFVi1POExEcG1LRHVnWllvTFRERUNQVA?oc=5",
+      "date": "2026-12-21",
+      "source": "CNN",
+      "summary": "Can Trump and Eisenkot turn military gains into diplomatic agreements? CNN"
     },
     {
       "category": "world",
@@ -203,6 +203,15 @@
       "date": "2026-12-21",
       "source": "The Jerusalem Post",
       "summary": "Gadi Eisenkot gov't outreach to Arab countries renews hope for improved ties The Jerusalem Post"
+    },
+    {
+      "category": "world",
+      "label": "World Developments",
+      "title": "Lapid trades accusations with French FM in Jerusalem as countries look to mend ties - The Times of Israel",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbS1JMG45WGdueEMtYi1VSTRZemk5X2t2bVBtcHpfQUh6cDhzWlJ6aTcxUXNGa0JERHh3cWR1VjBZa3RBbFFDX2t6RFBVYlk3OEo0N0Q2OE5OeXVHaFRFdGtUempTRElDQ3RQNEVjdW9RTGo0NnNHWmxGR2JhS3Z2cDQxc2h4aHIzVDl3TWZBUXlnQ21vQUhPWFJSRk1hbGpLSlhHQ3hYRU9VeV9GSHQ3TGdZQljSAboBQVVfeXFMTXB0VUhwa3h6cUJrYXBMblExUXJ6Y2RGdFc3NS03REp3blVaQUMwOWN4dHB5bUhtdVlJeVB5V0V6eG5SWWU0SDctNFY1dV8yQlRkVEJZYTdhcEl4TTNxUGI2dnRzTjh3WE9SSkpYZkNtckh4cGgwNUcwNjhYVXE5SXlCVGpYX0M5MUljb3hpTGFPZTNYcEkwaEgxdzNYSnBhV19qTDQ4eWNHUnpxVUpGcFM2VFlfLUJTTTRR?oc=5",
+      "date": "2026-12-20",
+      "source": "The Times of Israel",
+      "summary": "Lapid trades accusations with French FM in Jerusalem as countries look to mend ties The Times of Israel"
     },
     {
       "category": "world",
@@ -225,6 +234,15 @@
     {
       "category": "world",
       "label": "World Developments",
+      "title": "Barrot pledges renewed ties with Israel, increased pressure on Iran in meeting with Lapid - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTDg4NGZwZHRxMlo0ZVBwNWtoM2J0TlltMk9LRzg5S1lUUjBHMUFHQVNJQzVueDBPVExzX1lCckhyd0RYemdyT2JzbTJWSDR1dFljeUlaeWpjOUJ4T2dLNXNROHp0TU5nTWJCM3ZxaXFGNVc0ZXBTbEpKYW53UDgySVFEMXlHc3RGa29zUDFmYWdrZC1TVDk4Z2hR?oc=5",
+      "date": "2026-12-21",
+      "source": "Yahoo",
+      "summary": "Barrot pledges renewed ties with Israel, increased pressure on Iran in meeting with Lapid Yahoo"
+    },
+    {
+      "category": "world",
+      "label": "World Developments",
       "title": "Diplomacy under fire: Gideon Sa'ar on Iran, Europe, and the battles Israel cannot afford to lose - The Jerusalem Post",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83Z3RDaUNRUGVQeEd4cV9sWjVMdW1wTGQ1TlNINUVBRElmWEJkay0tb292R09FWTlSc0U1QktDMUQzQ2VIZ1NybDdkSzlKNWhvTzVkXzdWRE9IT2Zz?oc=5",
       "date": "2026-12-18",
@@ -239,24 +257,6 @@
       "date": "2026-12-18",
       "source": "The Jerusalem Post",
       "summary": "Gadi Eisenkot must seize the moment for Israel and win back the West The Jerusalem Post"
-    },
-    {
-      "category": "world",
-      "label": "World Developments",
-      "title": "Lapid stresses commitment to Trump's Gaza plan, need to disarm Hamas in meeting with Board of Peace officials - The Times of Israel",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRnA2WUMtVjJSVG9sLWVvSWpQZnJaTmFjMzJ4bjhQOEpSY0o3ZUdrMU03bWdQX1FyZDlFR29oQ1BzNTV2X295OS01YUZFc1JTNTZsMDNpc253Uy1xQTBia1dIc0M3emdRczFSZlc0REttUF8xUy1TVHYzM0ZaUlJsdVlaWW5fLVBLY1dxMzJTQ3NmWEpoLVdfcGR6N20wcTVXN2dYbnp3SWd0UzRyakVrTE5CR1oyWUVITHY5QmtmMUI3dTBMdVp1dDVSblphZndPZTIxRExRendvRG5fd3JzSU5xaUJ5T0V6?oc=5",
-      "date": "2026-12-21",
-      "source": "The Times of Israel",
-      "summary": "Lapid stresses commitment to Trump's Gaza plan, need to disarm Hamas in meeting with Board of Peace officials The Times of Israel"
-    },
-    {
-      "category": "world",
-      "label": "World Developments",
-      "title": "FM Yair Lapid must not turn Israel's diplomatic reset into an apology tour - opinion - The Jerusalem Post",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lQzBaRXczY2pYMElTVDFMSG5MLUhkcTlFVHF2ZWxMMlhtVHA2cjZFZDVscmJqVzJ4RFJ3My1WSWdORVo3cmlLeUdzQy1NMHFieUF6T1hsWQ?oc=5",
-      "date": "2026-12-19",
-      "source": "The Jerusalem Post",
-      "summary": "FM Yair Lapid must not turn Israel's diplomatic reset into an apology tour - opinion The Jerusalem Post"
     }
   ]
 }
