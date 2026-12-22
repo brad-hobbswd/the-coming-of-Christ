@@ -1,0 +1,35 @@
+/* Dedicated book presentation page */
+.book-page{max-width:1180px;padding:clamp(34px,6vw,76px) clamp(18px,4vw,42px) 82px}
+.book-showcase{display:grid;grid-template-columns:minmax(260px,.82fr) minmax(0,1.18fr);align-items:center;gap:clamp(34px,6vw,78px);padding:clamp(26px,5vw,58px);background:#101c2b;color:#f7f3e9;border:1px solid #a98a50;box-shadow:0 18px 44px rgba(16,28,43,.14)}
+.book-art{max-width:430px;margin:auto;position:relative}
+.book-art:before{content:"";position:absolute;inset:12px -10px -12px 10px;border:1px solid rgba(217,201,159,.48);pointer-events:none}
+.book-art img{position:relative;display:block;width:100%;height:auto;max-height:680px;object-fit:contain;box-shadow:0 18px 38px rgba(0,0,0,.38)}
+.book-intro{max-width:600px}.book-kicker,.section-kicker{margin:0 0 12px;color:#b69a61;text-transform:uppercase;letter-spacing:.2em;font-size:.75rem;font-weight:700}
+.book-intro h1{margin:0;color:#fbf7ed;text-align:left;font-size:clamp(2.8rem,5vw,4.7rem);line-height:1.02;letter-spacing:.015em}
+.book-subtitle{margin:22px 0 0;color:#e5dcc8;font:clamp(1.3rem,2.3vw,1.8rem)/1.35 "Crimson Pro",Georgia,serif}
+.gold-rule{width:72px;height:2px;background:#b69a61;margin:26px 0}
+.book-author{margin:0;color:#d9c99f;text-transform:uppercase;letter-spacing:.16em;font-size:.82rem;font-weight:700}
+.book-lead{margin:22px 0 0;color:#e2e5e8;font-size:1.06rem;line-height:1.8}
+.book-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.book-description{max-width:850px;margin:82px auto 0;text-align:center}
+.book-description h2,.book-structure h2{margin:0;color:#101c2b;font:500 clamp(2rem,4vw,3rem)/1.15 "Crimson Pro",Georgia,serif}
+.description-copy{max-width:790px;margin:18px auto 0;color:#4d514f;font-size:1.04rem;line-height:1.9;text-align:left}
+.book-topics{margin-top:86px}.book-topics .section-heading{margin-bottom:28px}
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.topic-card{min-height:190px;padding:24px;background:#fbf7ed;border:1px solid #d4c7ae;border-top:2px solid #b69a61}
+.topic-card span{color:#9a7c47;font:600 1rem "Crimson Pro",Georgia,serif;letter-spacing:.1em}
+.topic-card h3{margin:12px 0 7px;color:#101c2b;font-size:1.35rem;font-weight:500;line-height:1.2}
+.topic-card p{margin:0;color:#62645f;font-size:.94rem;line-height:1.65}
+.book-structure{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center;margin-top:86px;padding:clamp(26px,4vw,42px);background:#e9e0cf;border:1px solid #d4c7ae}
+.book-structure>div:first-child>p:last-child{color:#5c5a52;line-height:1.8}
+.structure-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.structure-links a{display:flex;min-height:160px;flex-direction:column;align-items:flex-start;justify-content:center;padding:16px;background:#fbf7ed;border:1px solid #d4c7ae;text-decoration:none;transition:transform .2s ease,border-color .2s ease}
+.structure-links a:hover{transform:translateY(-3px);border-color:#a98a50}
+.structure-links span{color:#9a7c47;font:600 1.8rem "Crimson Pro",Georgia,serif}
+.structure-links strong{margin-top:8px;color:#101c2b;font:600 1.05rem "Crimson Pro",Georgia,serif}
+.structure-links small{margin-top:5px;color:#62645f;line-height:1.45}
+.book-closing{margin-top:82px;padding:42px 24px;text-align:center;background:#101c2b;border:1px solid #a98a50}
+.book-closing blockquote{max-width:760px;margin:0 auto;color:#f5f1e8;font:italic clamp(1.45rem,3vw,2rem)/1.4 "Crimson Pro",Georgia,serif}
+.book-closing cite{display:block;margin:14px 0 26px;color:#d9c99f;font-size:.8rem;font-style:normal;letter-spacing:.15em}
+@media(max-width:850px){.book-showcase{grid-template-columns:minmax(0,1fr);gap:38px}.book-art{width:min(100%,390px)}.book-intro{max-width:none;text-align:center}.book-intro h1{text-align:center}.gold-rule{margin:24px auto}.book-actions{justify-content:center}.topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.book-structure{grid-template-columns:1fr}}
+@media(max-width:560px){.book-page{padding:22px 14px 54px}.book-showcase{padding:22px 18px;gap:30px}.book-art{width:min(100%,310px)}.book-intro h1{font-size:2.8rem}.book-subtitle{font-size:1.35rem}.book-description,.book-topics,.book-structure,.book-closing{margin-top:58px}.description-copy{text-align:left;font-size:.98rem}.topic-grid,.structure-links{grid-template-columns:1fr}.topic-card{min-height:0}.structure-links a{min-height:112px}.book-actions{flex-direction:column}.book-actions .button{width:100%}}
