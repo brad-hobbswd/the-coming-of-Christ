@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-22T17:58:22.217240+00:00",
+  "updated_utc": "2026-12-23T17:54:41.359227+00:00",
   "notice": "Website updates are generated from commits to The Coming of Christ only. Related news is external reporting on biblical and historical research and relevant world developments. Headlines are not presented as proof of prophetic fulfillment.",
   "feed_status": [
     "research: 8",
@@ -117,6 +117,15 @@
     {
       "category": "research",
       "label": "Biblical & Historical Research",
+      "title": "Top 10 Biblical Archaeology Stories of 2026 - Christianity Today",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQk15bS1QcGRnc1Q1N0x5aWx0Wm9lc1k0bV9kZ1FhaFJfQkY1QTZXOTFySFlUdDcxZmJvdmI5SmZuc2Ftb0taOUlWVTVsSUx5RVRVWGwwVXhtN2hDWGdVY0pwWFZ4TXRMS0kyS3pnR3hNMUdJUGM4Sk5wZzB4MFNoUE5MSFpJcGFRV0p5WHlnaw?oc=5",
+      "date": "2026-12-23",
+      "source": "Christianity Today",
+      "summary": "Top 10 Biblical Archaeology Stories of 2026 Christianity Today"
+    },
+    {
+      "category": "research",
+      "label": "Biblical & Historical Research",
       "title": "Does Archaeology Prove the Bible Is True? What Dinesh D’Souza Discovered. - Harvest.org",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS2NDaW12Y0RGeGtsT1pycmZSMTNxbjhvNWtwTjVrZ3dtLUxadkNtTGNRaWdTWHpiR25Yc2xxRDloWTA1NHNteE5nZGxDbFFzN3hIcE5YV216ejJXeUJEXzVhR1B0d1pXSFNEVk43QjFLbHNBQ244ZkFYYXJsZXRIcG9DOVdzTjYydjVuM0hreHFNbWZ3SEpqcWNtUUZPOV9SYjRaSkNyeDQ?oc=5",
       "date": "2026-10-21",
@@ -178,13 +187,22 @@
       "summary": "10 Important Biblical Archaeological Finds Aish.com"
     },
     {
-      "category": "research",
-      "label": "Biblical & Historical Research",
-      "title": "Why do similarities between the Qumran community and early Christians not prove a direct connection? - Britannica",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNemNCWU0waC11WkxidzcyaEtxZEEzRkk3RWppLWxXTWkzUXhDMkdJcVpaS3prSU9GQ1VSU29vNHpjT3dTQnBSTHpvUTRKRm5PdlpTMXh3WjZFMnNlbWJNWlFDUmpsaWxPbXhDRng0RVhqb2tpQV9LSXpSRmFhVXh5bnpXdG82NFVUUUJPVzkyVXNxYkZPUUhjcEx4VFdfQnhiVWpOZ0VIVnVjRkdTbWh4MlBob3UxNmVLUkpMbG5ZQ2duWklGZHVOc3RHQjc?oc=5",
-      "date": "2026-11-23",
-      "source": "Britannica",
-      "summary": "Why do similarities between the Qumran community and early Christians not prove a direct connection? Britannica"
+      "category": "world",
+      "label": "World Developments",
+      "title": "The key trends set to shape the Middle East in 2027 - The New Arab",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZaFlDREtLUHFKUHk4NFcwWk8tVUlFZHdVZmhuOV9yTVFTRDdGVkJOdGw0SGlmZDNiNUhkUFRva3EtOUNMdzNzQ0xxTWRUc2tuZk01Zzh4OU9GMi00Vi14Qm1CMXh6VjNTNG03c2NFMFhGWHFMd3hQbFd30gF_QVVfeXFMTnQyYnpVQzJkS1dSMnR6YXpISk85U0pyM2I4ZlhKM0NJbnJWWFFFUFdxYWQ0LWJsLWk3endJV0o5SlkwRGdOMjFhczIxWEZ1b1FVa2hxLW5zcnZPQ2Z4cUFRMDhzckNNazZTVVl6LWhUT2FiOVlwck40WFppZmtPVQ?oc=5",
+      "date": "2026-12-23",
+      "source": "The New Arab",
+      "summary": "The key trends set to shape the Middle East in 2027 The New Arab"
+    },
+    {
+      "category": "world",
+      "label": "World Developments",
+      "title": "Was 2026 a turning point for the Middle East? - Al Majalla",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYlNnbVNUWlhDM2xFZGV6SzNBM0FQLWdBMW9yTjBNSzdWWEw4NFliR2tLWlhndlVCSEgtS1NBYmp0bVkwdUpzRERISXRPQjgzbFNWNHo0RFJuU0NZZm5mMnNxeHJOZXJUWFJfRm1FbTBRb3BERkM1MjBsRUQ1dnhzbjhfcDQ?oc=5",
+      "date": "2026-12-23",
+      "source": "Al Majalla",
+      "summary": "Was 2026 a turning point for the Middle East? Al Majalla"
     },
     {
       "category": "world",
@@ -207,6 +225,15 @@
     {
       "category": "world",
       "label": "World Developments",
+      "title": "Israel's new leader offers Trump openings on Gaza and Iran diplomacy - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5",
+      "date": "2026-12-16",
+      "source": "Reuters",
+      "summary": "Israel's new leader offers Trump openings on Gaza and Iran diplomacy Reuters"
+    },
+    {
+      "category": "world",
+      "label": "World Developments",
       "title": "Foreign Minister Discusses Strengthening Bilateral Relations and Regional Developments with the UK Minister of State for the Middle East – Ministry of Foreign Affairs of the Republic of IRAQ - وزارة الخارجية العراقية",
       "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9Yc1lmcUJJXzhJWTJuMDlLOFhRUkhXbGw5OVloNUZHSnFoNWU0ZlExSUdYY1IxU1BkaVpuU1QyaTZIQ2l6aEE?oc=5",
       "date": "2026-12-05",
@@ -225,38 +252,11 @@
     {
       "category": "world",
       "label": "World Developments",
-      "title": "The Fantasy of a Turkish Middle East - Foreign Affairs",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Xa0xRd19STUk2S2JNbTVNZUw4QThNaUsxYzlHbVBGM1RWMk9EM0VqZ3BnTld5NE1QS1RpTzVrZldVUEhqWF84dlFVbjlDdXNuUDNWaUwyRE1VdjdIYVhkRWRjLVlUektST2JnMU5hX2g2aWc?oc=5",
-      "date": "2026-11-17",
-      "source": "Foreign Affairs",
-      "summary": "The Fantasy of a Turkish Middle East Foreign Affairs"
-    },
-    {
-      "category": "world",
-      "label": "World Developments",
-      "title": "Political Science Professor Discusses America’s Middle East - The Amherst Student",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGtOMXVoMHZsdmQ2cDcxWXRoT3pFMU4wdHBZb3dQZFByU0VLNjVQMEotVnd4eXJKWXVQZmdybEFDbks0OFdtVGZBeW9NNjFYS0NfaHdUMEZrSi1iVTBqTWE1X3ZyYTdOVGRjdUc5T0JUY3JvYk11dFdVRTU2Qjh0cDlBOFExMU9jZmFiNllJa2JiRFJ0aTVPUzV3?oc=5",
-      "date": "2026-11-04",
-      "source": "The Amherst Student",
-      "summary": "Political Science Professor Discusses America’s Middle East The Amherst Student"
-    },
-    {
-      "category": "world",
-      "label": "World Developments",
-      "title": "Choosing Orbits: China’s Space Diplomacy in the Middle East - Texas National Security Review",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdUVlZ01Ba1lmWTBvd0FWUDhQRFk5dEsxR0otREV5eFlYbXVUWklXU3lDSmhVVkdKc0RfdV9QS1Z6SFI4UFdyMGRRMnRZemVIdHNmaHRoVTZMYWdNTElTc3dqTDRxazRHSWktc0VXZS02elhPN0p5UzZoWWY0ZjdmR3dEOGxwOW1wdmJB?oc=5",
-      "date": "2026-07-06",
-      "source": "Texas National Security Review",
-      "summary": "Choosing Orbits: China’s Space Diplomacy in the Middle East Texas National Security Review"
-    },
-    {
-      "category": "world",
-      "label": "World Developments",
-      "title": "The Mecca Defense Alliance and the Potential for a New Regional Security Framework - Middle East Institute",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZnpodUtGejlFLXlZWTk4UmRCMHlFZUl6dE9SOWlsM19tRER5b2hOMWJncExBeGpWeG54S0xjS0pDZTY4UFNHdkNERnVGS290czQ3ekJCaWJTTkdjYmljYUFlVVFSUmhIc00xbC1XRVJ5ZmhPUFBpSTBYMmd3UmdWLVBvWUwtdEl0bm0yelY1SnVLb1RJV05DSEdhYy1weXNkZFVadmRoUjk4Zw?oc=5",
-      "date": "2026-10-14",
-      "source": "Middle East Institute",
-      "summary": "The Mecca Defense Alliance and the Potential for a New Regional Security Framework Middle East Institute"
+      "title": "Pakistan Wants to Become a Regional Power: How Realistic Are Islamabad’s Plans for the Middle East and South Asia? - TodayPress.tv",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUXFQczJtdG9BdmZYWXhaUENSN1V1ZGp2ZnZmMFg5dG03VnBRSG5uZ05CWW04dkJ5cXhCWUxVbjIyQk1yNmxhV3JFYkJYUVhhVzhoU0ZlYUFDNW50RFdCcldfcF8waHVPMTJlVWdhLWNDRDNjMlZOS1gxMTNDbXhGMWxjRWE3SHlJWExQVDRmaVZVNlpmQzJVUzE0OFZUQUhLQnhITjY1ckRIZ0o4TTEyWHh1QXVPVndHV2haenV6dXB4blp3M3oxZ2FmcE05R3R0NWI0VFRscmNxWlllZnc?oc=5",
+      "date": "2026-12-22",
+      "source": "TodayPress.tv",
+      "summary": "Pakistan Wants to Become a Regional Power: How Realistic Are Islamabad’s Plans for the Middle East and South Asia? TodayPress.tv"
     }
   ]
 }
